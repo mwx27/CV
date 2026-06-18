@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-**Last Updated:** 2026-06-16 16:00 CEST
+**Last Updated:** 2026-06-18 10:48 CEST
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
@@ -14,6 +14,7 @@ Package manager is **pnpm** (`pnpm@10.33.4`). There is no test suite.
 - `pnpm build` — production build
 - `pnpm start` — serve the production build
 - `pnpm lint` — ESLint (`eslint-config-next`)
+- `pnpm bundle` — regenerate the AI knowledge bundle into `n8n/` (gitignored)
 
 ## What this is
 
@@ -43,7 +44,7 @@ CV content is hand-authored **TypeScript**, not markdown or a CMS. `content/cv.e
 
 - `features/chat/` (client) — `ChatWidget.tsx` is a thin shell: open/close state, scroll-to-bottom, and the dialog skeleton. Chat data, network and session live in `hooks/useChat.ts` (generates `sessionId` once per mount, POSTs `{message, sessionId}`). UI pieces sit under `components/` (`MessageBubble`, `ChatHeader`, `ChatInput`, `ChatLauncherButton`, `TypingIndicator`); each folder re-exports through an `index.ts` barrel. A second hook, `hooks/useNudgeStorm.ts`, owns the once-per-session attract sequence — an idle visitor gets a teaser nudge (`ChatNudge`), then an `ElectricStorm` sweeps in and auto-opens the chat (guarded by the `cv-chat-nudge-seen` sessionStorage key; a `TEST` flag in the hook replays it on tab activation for tuning). Assistant replies render markdown (CommonMark + GFM via `react-markdown` + `remark-gfm`); user messages stay plain text. EN/PL UI labels live in `strings.ts`.
 - `app/api/chat/route.ts` — thin proxy. Validates the message (non-empty, ≤2000 chars), forwards to `N8N_CHAT_WEBHOOK_URL`, aborts at 55s (just under the 60s `maxDuration` so a hung upstream returns a clean 504), and returns `{answer}`. **No model or knowledge lives here** — the actual Claude call and the knowledge bundle live in an n8n workflow.
-- This is deliberately **long-context, not RAG**: the entire bundle is pasted into n8n by hand. `/api/knowledge` is a **dev-only** generator (returns 404 in production) for regenerating that bundle to copy into n8n.
+- This is deliberately **long-context, not RAG**: the entire bundle is pasted into n8n by hand. `pnpm bundle` (`scripts/build-bundle.ts`) regenerates it, writing a dated `n8n/knowledge-bundle-<YYYY-MM-DDThhmm>.md` (gitignored) to copy into n8n.
 
 ### Engagement analytics
 
@@ -63,7 +64,7 @@ These directories are **local-only**, not in the repo — a fresh clone won't ha
 - `content/data-inventories-public/` — curated, public-safe versions of the above. These are what `bundle.ts` reads (`loadInventories()`) and what the bot is allowed to expose.
 - `n8n/` — exported n8n workflow JSON; a deployment artifact that embeds the bundle.
 
-Only the `content/*.ts` files are tracked in git. When editing the bot's knowledge, edit the public inventories and regenerate via `/api/knowledge`; the private inventories are the raw source you curate down from.
+Only the `content/*.ts` files are tracked in git. When editing the bot's knowledge, edit the public inventories and regenerate via `pnpm bundle`; the private inventories are the raw source you curate down from.
 
 ## Conventions
 

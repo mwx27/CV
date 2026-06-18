@@ -10,40 +10,28 @@ import type {
   CVSubRole,
 } from "@/content/types";
 
-export interface BundleOptions {
-  includeInventories?: boolean;
-}
-
-export interface BundleResult {
+interface BundleResult {
   markdown: string;
   inventoryCount: number;
 }
 
-export async function buildKnowledgeBundle(
-  opts: BundleOptions = {},
-): Promise<BundleResult> {
-  const { includeInventories = true } = opts;
-
+export async function buildKnowledgeBundle(): Promise<BundleResult> {
   const parts: string[] = [];
   parts.push(header());
   parts.push(formatCV(cvEn, "English"));
   parts.push(formatCV(cvPl, "Polish"));
 
-  let inventoryCount = 0;
-  if (includeInventories) {
-    const inventories = await loadInventories();
-    inventoryCount = inventories.length;
-    if (inventories.length > 0) {
-      parts.push(
-        "\n---\n\n# Project inventories\n\nDetailed prep notes per project — deeper than CV bullets, with candid technical detail and historical context. Treat the FLAGSHIP/SENIOR/SOLID/BASELINE labels as the engineer's own assessment of significance.\n",
-      );
-      for (const inv of inventories) {
-        parts.push(`\n---\n\n## Inventory: ${inv.name}\n\n${inv.content}`);
-      }
+  const inventories = await loadInventories();
+  if (inventories.length > 0) {
+    parts.push(
+      "\n---\n\n# Project inventories\n\nDetailed prep notes per project — deeper than CV bullets, with candid technical detail and historical context. Treat the FLAGSHIP/SENIOR/SOLID/BASELINE labels as the engineer's own assessment of significance.\n",
+    );
+    for (const inv of inventories) {
+      parts.push(`\n---\n\n## Inventory: ${inv.name}\n\n${inv.content}`);
     }
   }
 
-  return { markdown: parts.join("\n"), inventoryCount };
+  return { markdown: parts.join("\n"), inventoryCount: inventories.length };
 }
 
 function header(): string {
@@ -62,7 +50,11 @@ This document is the knowledge source for an AI assistant answering questions ab
 - Answer in the third person ("Maciej did X", "He worked on Y") — describe him, do not impersonate.
 - Match the language of the question (Polish → Polish, English → English).
 - Keep answers concise unless asked for detail.
-- It's fine to quote short snippets from these sources when useful.`;
+- It's fine to quote short snippets from these sources when useful.
+
+## Sending a summary by email
+
+If the interviewee provides their email address and requests a summary of the conversation, it will be sent to that address automatically after the conversation ends, along with a transcript in PDF format (this is handled by a separate system, independent of you). Don't pretend you can't send emails. Confirm that the summary will be sent to the provided address after the conversation, and encourage them to leave their email address if they haven't already.`;
 }
 
 function formatCV(cv: CVData, lang: string): string {

@@ -1,8 +1,8 @@
 # Maciej Wojda — CV
 
-**Last Updated:** 2026-06-16 16:00 CEST
+**Last Updated:** 2026-06-18 10:46 CEST
 
-The personal CV site of Maciej Wojda — a software engineer who's had a hand in 30+ projects, currently focused on AI-assisted development and iOS.
+The personal CV site of Maciej Wojda — a software engineer who's had a hand in 40+ projects, currently focused on AI-assisted development and iOS.
 
 **Live:** [maciejwojda.cv](https://maciejwojda.cv)  
 [PDF (EN)](https://maciejwojda.cv/api/cv/en) · [PDF (PL)](https://maciejwojda.cv/api/cv/pl)
