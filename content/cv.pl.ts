@@ -59,12 +59,12 @@ export const cvPl: CVData = {
       employmentType: "pełny etat",
       subRoles: [
         {
-          company: "Aplikacja telekomunikacyjna, iOS (pivot)",
-          logo: "/logos/nda.png",
-          period: "04.2026",
+          company: "CallNinja — AI filtrujące połączenia seniorów, dla opiekunów",
+          logo: "/logos/callninja.png",
+          period: "04.2026 – 06.2026",
           details: ["produkt wewnętrzny Xfaang", "iOS"],
           bullets: [
-            "Przejęcie wczesnego prototypu i doprowadzenie aplikacji do wersji beta",
+            "Przejęcie wczesnego prototypu i doprowadzenie aplikacji do publikacji w App Store",
             "Autonomia w decyzjach produktowych i architektonicznych, w ramach ogólnych wytycznych biznesowych",
             "Wprowadzenie architektury MVVM-lite z @Observable ViewModelami i DI opartym na protokołach",
             "Uwierzytelnienie: krótkożyjące JWT w Keychainie, rotacja refresh tokenów, actor-isolated API client z deduplikacją odświeżania",
@@ -72,7 +72,7 @@ export const cvPl: CVData = {
           ],
           techStack: "Swift + SwiftUI, Swift Concurrency, SwiftData, Swift Testing, Keychain, MVVM",
           aiTool: "Claude Code",
-          status: "dostępna w TestFlight (beta)",
+          status: "dostępna w App Store",
         },
         {
           company: "Aplikacja telekomunikacyjna, iOS",
@@ -88,7 +88,7 @@ export const cvPl: CVData = {
           status: "core ukończony — pivot do podobnej aplikacji",
         },
         {
-          company: "TasteRay (personalizowane rekomendacje filmów/seriali)",
+          company: "TasteRay — personalizowane rekomendacje filmów/seriali",
           logo: "/logos/tasteray.png",
           period: "11.2025 – obecnie",
           details: ["oddelegowanie z Xfaang", "produkt publiczny", "Android, iOS"],
@@ -106,7 +106,7 @@ export const cvPl: CVData = {
           status: "w rozwoju",
         },
         {
-          company: "ReCloth (wirtualna szafa z asystentem AI)",
+          company: "ReCloth — wirtualna szafa z asystentem AI",
           logo: "/logos/recloth.png",
           period: "10.2025",
           details: ["produkt wewnętrzny Xfaang", "Android"],

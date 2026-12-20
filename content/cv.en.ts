@@ -59,12 +59,12 @@ export const cvEn: CVData = {
       employmentType: "full time",
       subRoles: [
         {
-          company: "Telecom app, iOS (pivot)",
-          logo: "/logos/nda.png",
-          period: "04.2026",
+          company: "CallNinja — AI call screening for seniors' caregivers",
+          logo: "/logos/callninja.png",
+          period: "04.2026 – 06.2026",
           details: ["in-house Xfaang product", "iOS"],
           bullets: [
-            "Took over an early prototype and brought the app to beta",
+            "Took over an early prototype and brought the app to App Store release",
             "Owned all product and architectural decisions, working within high-level business guidelines",
             "Introduced an MVVM-lite architecture with @Observable ViewModels and protocol-based DI",
             "Designed authentication based on: short-lived JWTs in Keychain, refresh token rotation, and an actor-isolated API client with deduplicated refresh",
@@ -72,7 +72,7 @@ export const cvEn: CVData = {
           ],
           techStack: "Swift + SwiftUI, Swift Concurrency, SwiftData, Swift Testing, Keychain, MVVM",
           aiTool: "Claude Code",
-          status: "Available on TestFlight (beta)",
+          status: "Published on the App Store",
         },
         {
           company: "Telecom app, iOS",
@@ -88,7 +88,7 @@ export const cvEn: CVData = {
           status: "Core delivered — pivoted to a similar app",
         },
         {
-          company: "TasteRay (personalized movie/TV recommendations)",
+          company: "TasteRay — personalized movie/TV recommendations",
           logo: "/logos/tasteray.png",
           period: "11.2025 – present",
           details: ["delegated from Xfaang", "public product", "Android, iOS"],
@@ -106,7 +106,7 @@ export const cvEn: CVData = {
           status: "In development",
         },
         {
-          company: "ReCloth (virtual wardrobe with AI assistant)",
+          company: "ReCloth — virtual wardrobe with AI assistant",
           logo: "/logos/recloth.png",
           period: "10.2025",
           details: ["in-house Xfaang product", "Android"],
