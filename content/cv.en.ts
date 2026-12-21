@@ -59,6 +59,22 @@ export const cvEn: CVData = {
       employmentType: "full time",
       subRoles: [
         {
+          company: "Carternity — AI garage buddy for DIY car repair",
+          logo: "/logos/carternity.png",
+          period: "04.2026 – 08.2026",
+          details: ["delegated from Xfaang", "client: Carternity startup", "Android, iOS"],
+          bullets: [
+            "AI chat reply blocks (checklist, multiple choice, links, media), own Markdown renderer",
+            "VIN scan with the camera (ML Kit OCR + torch), decoded specs prefilled with a preview",
+            "Offline cold start: Clerk resource cache instead of a hang on the splash, query cache persisted in MMKV",
+            "28 feature docs kept in sync with the code by honest-docs, my Claude Code plugin, checked in CI",
+          ],
+          techStack:
+            "React Native + Expo, TypeScript, NativeWind, TanStack Query + MMKV, Clerk, keyboard-controller, Sentry",
+          aiTool: "Claude Code",
+          status: "Handed over to the client ready for store release (TestFlight, APK)",
+        },
+        {
           company: "CallNinja — AI call screening for seniors' caregivers",
           logo: "/logos/callninja.png",
           period: "04.2026 – 06.2026",

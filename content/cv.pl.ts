@@ -59,6 +59,22 @@ export const cvPl: CVData = {
       employmentType: "pełny etat",
       subRoles: [
         {
+          company: "Carternity — asystent AI do samodzielnych napraw samochodu",
+          logo: "/logos/carternity.png",
+          period: "04.2026 – 08.2026",
+          details: ["oddelegowanie z Xfaang", "klient: startup Carternity", "Android, iOS"],
+          bullets: [
+            "Bloki odpowiedzi czatu AI (checklista, wielokrotny wybór, linki, media), własny renderer Markdown",
+            "Skan VIN aparatem (OCR ML Kit + latarka), dekodowanie i wypełnienie danych auta z podglądem",
+            "Start offline: resource cache Clerka zamiast zawieszenia na splashu, cache zapytań utrwalony w MMKV",
+            "28 dokumentów funkcji zgodnych z kodem dzięki mojemu pluginowi Claude Code (honest-docs), kontrola w CI",
+          ],
+          techStack:
+            "React Native + Expo, TypeScript, NativeWind, TanStack Query + MMKV, Clerk, keyboard-controller, Sentry",
+          aiTool: "Claude Code",
+          status: "przekazana klientowi, gotowa do publikacji w sklepach (TestFlight, APK)",
+        },
+        {
           company: "CallNinja — AI filtrujące połączenia seniorów, dla opiekunów",
           logo: "/logos/callninja.png",
           period: "04.2026 – 06.2026",
