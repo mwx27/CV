@@ -1,10 +1,10 @@
 import { StyleSheet, Text, Link } from "@react-pdf/renderer";
 import type { AppLocale } from "@/i18n/routing";
 import { MUTED, ACCENT } from "../styles";
-import { ExternalLinkIcon } from "./icons";
+import { ChatBubbleIcon, ExternalLinkIcon } from "./icons";
 
 // Top-right corner invite that replaced the old "Visit maciejwojda.cv" line: an
-// emoji + prompt whose tail (`link`) is styled like a link to nudge the reader
+// chat icon + prompt whose tail (`link`) is styled like a link to nudge the reader
 // into the chat. `href` is the tracked redirect built in CVDocument.
 
 // Chosen copy: a muted `lead` + a blue underlined `link` tail. Other candidates
@@ -17,7 +17,6 @@ const COPY: Record<AppLocale, { lead: string; link: string }> = { en: { lead: "Y
 
 const v = StyleSheet.create({
   cta: { marginTop: 3, flexDirection: "row", alignItems: "center", textDecoration: "none" },
-  emoji: { fontSize: 9 },
   lead: { fontSize: 8, color: MUTED, fontWeight: 700, marginLeft: 4 },
   link: { fontSize: 8, color: ACCENT, fontWeight: 700, letterSpacing: 0.2, textDecoration: "underline" },
 });
@@ -26,7 +25,7 @@ export function ChatCta({ href, locale }: { href: string; locale: AppLocale }) {
   const copy = COPY[locale];
   return (
     <Link src={href} style={v.cta}>
-      <Text style={v.emoji}>💬</Text>
+      <ChatBubbleIcon size={9} color={MUTED} />
       <Text style={v.lead}>{copy.lead}</Text>
       <Text style={v.link}>{copy.link}</Text>
       <ExternalLinkIcon size={7} color={ACCENT}/>

@@ -21,6 +21,14 @@ export function ExternalLinkIcon({ size = 7, color = AI }: { size?: number; colo
   );
 }
 
+export function ChatBubbleIcon({ size = 9, color = AI }: { size?: number; color?: string }) {
+  return (
+    <Svg viewBox="0 0 24 24" width={size} height={size}>
+      <Path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z" stroke={color} strokeWidth="2.4" fill="none" />
+    </Svg>
+  );
+}
+
 export function PdfContactIcon({ name, size = 9 }: { name: ContactIcon; size?: number }) {
   switch (name) {
     case "phone":
