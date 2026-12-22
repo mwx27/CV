@@ -13,7 +13,7 @@ export interface CVLink {
 export interface CVSubRole {
   company: string;
   logo?: string;
-  period: string;
+  period?: string;
   details?: string[];
   bullets: string[];
   techStack?: string;

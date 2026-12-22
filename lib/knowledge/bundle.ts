@@ -142,7 +142,7 @@ function formatRole(role: CVRole, labels: CVData["labels"]): string {
 
 function formatSubRole(sub: CVSubRole, labels: CVData["labels"]): string {
   const lines: string[] = [];
-  lines.push(`\n#### ${sub.company} (${sub.period})\n`);
+  lines.push(`\n#### ${sub.company}${sub.period ? ` (${sub.period})` : ""}\n`);
   if (sub.details && sub.details.length > 0) {
     lines.push(`*${sub.details.join(" · ")}*\n`);
   }

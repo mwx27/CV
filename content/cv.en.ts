@@ -56,7 +56,7 @@ export const cvEn: CVData = {
       company: "Xfaang software house",
       logo: "/logos/xfaang.png",
       period: "09.2025 – present",
-      employmentType: "full time",
+      employmentType: "full time / part time",
       subRoles: [
         {
           company: "Carternity — AI garage buddy for DIY car repair",
@@ -152,13 +152,49 @@ export const cvEn: CVData = {
         },
       ],
     },
+    {
+      title: "Systems engineer",
+      company: "MT Silesia",
+      logo: "/logos/mt-silesia.png",
+      period: "08.2026 – 12.2026",
+      employmentType: "half time",
+      bullets: [
+        "Shared my experience with agentic software development with the whole company",
+        "Co-authored the company standards for AI-assisted coding: rules, CLAUDE.md, tooling",
+        "Built a review page for AI-edited docs: EN|PL side by side, word-level diff, manual acceptance",
+      ],
+      subRoles: [
+        {
+          company: "MobileRoads — multi-tenant telematics and fleet management platform for trucks",
+          details: ["MT Silesia product", "web + mobile"],
+          bullets: [
+            "Hand-coded (no AI) maintenance of the legacy system",
+            "Rewrote the legacy system in a 3-person team — from the stack choice to TLV data from truck PLCs in tests",
+            "Designed the UI/UX of the new web app, partly modeled on the legacy version",
+            "Proposed and built new features adopted by management, e.g. a per-tenant client database with contacts",
+          ],
+          techStack: "Python + FastAPI (legacy), rewritten in TypeScript, Express.js, React + Vite, Keycloak (multi-tenant), React Native, monorepo",
+          aiTool: "Claude Code",
+        },
+        {
+          company: "ConfigTool — remote PLC configuration for trucks",
+          details: ["MT Silesia product", "Windows desktop app"],
+          bullets: [
+            "Took over the product from a departing engineer",
+            "Documented the desktop app and drafted requirements for its React Native successor",
+          ],
+          techStack: "Python + Kivy, TLV over UDP, LaTeX",
+          aiTool: "Claude Code",
+        },
+      ],
+    },
   ],
   itExperience: [
     {
       title: "Mobile app engineer",
       company: "Nexus (mobile app for Android/iOS)",
       logo: "/logos/nexus.png",
-      period: "12.2024 – 11.2025",
+      period: "12.2024 – 09.2025",
       employmentType: "part time",
       bullets: [
         "Brought a project frozen for over a year to near-production state",

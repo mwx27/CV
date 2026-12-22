@@ -56,7 +56,8 @@ function SubRoleBlock({ sub, techStackLabel, statusLabel, aiToolLabel }: { sub: 
     <div className="mt-3 pt-3 border-t border-[#d4d4d4] flex items-start justify-between gap-3">
       <div className="flex-1">
         <div className="text-[15px] font-semibold leading-tight">
-          {sub.company} <MetaText>({sub.period})</MetaText>
+          {sub.company}
+          {sub.period && <> <MetaText>({sub.period})</MetaText></>}
         </div>
         {sub.details && sub.details.length > 0 && (
           <MetaText className="block">{sub.details.join(" • ")}</MetaText>

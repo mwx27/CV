@@ -56,7 +56,7 @@ export const cvPl: CVData = {
       company: "Xfaang",
       logo: "/logos/xfaang.png",
       period: "09.2025 – obecnie",
-      employmentType: "pełny etat",
+      employmentType: "pełny etat / część etatu",
       subRoles: [
         {
           company: "Carternity — asystent AI do samodzielnych napraw samochodu",
@@ -152,13 +152,49 @@ export const cvPl: CVData = {
         },
       ],
     },
+    {
+      title: "Systems engineer",
+      company: "MT Silesia",
+      logo: "/logos/mt-silesia.png",
+      period: "08.2026 – 12.2026",
+      employmentType: "pół etatu",
+      bullets: [
+        "Dzielenie się z całą firmą doświadczeniem w agentycznym tworzeniu oprogramowania",
+        "Współautorstwo firmowych standardów kodowania z AI: reguły, CLAUDE.md, narzędzia",
+        "Strona przeglądu dokumentów edytowanych przez AI: EN|PL obok siebie, diff słów, ręczna akceptacja",
+      ],
+      subRoles: [
+        {
+          company: "MobileRoads — platforma multi-tenant do telematyki i zarządzania flotą ciężarówek",
+          details: ["produkt MT Silesia", "web + mobile"],
+          bullets: [
+            "Utrzymanie systemu legacy z kodem pisanym ręcznie, bez AI",
+            "Przepisanie systemu w 3-osobowym zespole — od wyboru technologii po dane TLV ze sterowników PLC w testach",
+            "Projekt UI/UX nowej aplikacji webowej, częściowo wzorowany na wersji legacy",
+            "Zaproponowanie i wdrożenie nowych funkcji przyjętych przez zarząd, m.in. bazy klientów każdego tenanta",
+          ],
+          techStack: "Python + FastAPI (legacy), przepisany na TypeScript, Express.js, React + Vite, Keycloak (multi-tenant), React Native, monorepo",
+          aiTool: "Claude Code",
+        },
+        {
+          company: "ConfigTool — zdalna konfiguracja sterowników PLC w ciężarówkach",
+          details: ["produkt MT Silesia", "aplikacja desktopowa Windows"],
+          bullets: [
+            "Przejęcie produktu od odchodzącego inżyniera",
+            "Dokumentacja aplikacji desktopowej i szkic wymagań jej następcy w React Native",
+          ],
+          techStack: "Python + Kivy, TLV po UDP, LaTeX",
+          aiTool: "Claude Code",
+        },
+      ],
+    },
   ],
   itExperience: [
     {
       title: "Inżynier aplikacji mobilnych",
       company: "Nexus (aplikacja mobilna na Android/iOS)",
       logo: "/logos/nexus.png",
-      period: "12.2024 – 11.2025",
+      period: "12.2024 – 09.2025",
       employmentType: "część etatu",
       bullets: [
         "Doprowadzenie projektu zamrożonego na ponad rok do stanu bliskiego produkcyjnego",

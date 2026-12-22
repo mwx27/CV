@@ -13,8 +13,8 @@ export function SubRoleView({ sub, labels }: { sub: CVSubRole; labels: RoleLabel
       <View style={s.subRoleHeader}>
         <View style={{ flex: 1 }}>
           <Text>
-            <Text style={s.subRoleCompany}>{sub.company} </Text>
-            <Text style={s.subRolePeriod}>({sub.period})</Text>
+            <Text style={s.subRoleCompany}>{sub.company}{sub.period ? " " : ""}</Text>
+            {sub.period && <Text style={s.subRolePeriod}>({sub.period})</Text>}
           </Text>
           {sub.details && sub.details.length > 0 && (
             <Text style={s.subRolePeriod}>{sub.details.join(" • ")}</Text>
