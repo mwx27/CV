@@ -70,6 +70,8 @@ export const s = StyleSheet.create({
   roleTitle: { fontSize: 10.5, fontWeight: 700 },
   rolePeriod: { fontSize: 8.5, fontWeight: 400, color: MUTED },
   company: { marginTop: 1, fontSize: 8.5 },
+  companyLink: { color: "#1A1A1A", textDecoration: "none" },
+  logoLink: { flexShrink: 0 },
   logo: { height: 24, width: 76, objectFit: "contain", objectPosition: "right", flexShrink: 0 },
   logoLg: { height: 48, width: 56, objectFit: "contain", objectPosition: "right", flexShrink: 0 },
   bulletRow: { flexDirection: "row", marginTop: 1 },

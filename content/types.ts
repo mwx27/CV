@@ -12,6 +12,7 @@ export interface CVLink {
 
 export interface CVSubRole {
   company: string;
+  companyUrl?: string;
   logo?: string;
   period?: string;
   details?: string[];
@@ -24,6 +25,7 @@ export interface CVSubRole {
 export interface CVRole {
   title: string;
   company?: string;
+  companyUrl?: string;
   logo?: string;
   logoSize?: "default" | "lg";
   period: string;

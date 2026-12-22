@@ -2,6 +2,7 @@ import { Text, View, Image } from "@react-pdf/renderer";
 import type { CVRole } from "@/content/types";
 import { s } from "../styles";
 import { Bullet } from "./Bullet";
+import { OptionalLink } from "./OptionalLink";
 import { SubRoleView, type RoleLabels } from "./SubRoleView";
 
 export function RoleView({
@@ -23,11 +24,17 @@ export function RoleView({
               ({role.period}{role.employmentType ? `, ${role.employmentType}` : ""})
             </Text>
           </Text>
-          {role.company && <Text style={s.company}>{role.company}</Text>}
+          {role.company && (
+            <Text style={s.company}>
+              <OptionalLink src={role.companyUrl} style={s.companyLink}>{role.company}</OptionalLink>
+            </Text>
+          )}
           {role.bullets?.map((b, i) => <Bullet key={i} text={b} />)}
         </View>
         {role.logo && (
-          <Image src={role.logo} style={role.logoSize === "lg" ? s.logoLg : s.logo} />
+          <OptionalLink src={role.companyUrl} style={s.logoLink}>
+            <Image src={role.logo} style={role.logoSize === "lg" ? s.logoLg : s.logo} />
+          </OptionalLink>
         )}
       </View>
       {role.subRoles?.map((sr) => <SubRoleView key={sr.company} sub={sr} labels={labels} />)}

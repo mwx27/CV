@@ -1,4 +1,5 @@
 import Image from "next/image";
+import type { ReactNode } from "react";
 import type { CVRole, CVSubRole } from "@/content/types";
 import { EntryCard } from "./EntryCard";
 import { MetaText } from "./MetaText";
@@ -31,6 +32,15 @@ function CompanyLogo({
   );
 }
 
+function OptionalLink({ href, className, children }: { href?: string; className?: string; children: ReactNode }) {
+  if (!href) return <>{children}</>;
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer" className={className}>
+      {children}
+    </a>
+  );
+}
+
 function BulletList({ bullets }: { bullets: string[] }) {
   return (
     <ul className="mt-1 list-disc pl-5 text-sm leading-snug space-y-0.5">
@@ -56,7 +66,7 @@ function SubRoleBlock({ sub, techStackLabel, statusLabel, aiToolLabel }: { sub: 
     <div className="mt-3 pt-3 border-t border-[#d4d4d4] flex items-start justify-between gap-3">
       <div className="flex-1">
         <div className="text-[15px] font-semibold leading-tight">
-          {sub.company}
+          <OptionalLink href={sub.companyUrl} className="hover:underline">{sub.company}</OptionalLink>
           {sub.period && <> <MetaText>({sub.period})</MetaText></>}
         </div>
         {sub.details && sub.details.length > 0 && (
@@ -82,7 +92,11 @@ function SubRoleBlock({ sub, techStackLabel, statusLabel, aiToolLabel }: { sub: 
           </p>
         )}
       </div>
-      {sub.logo && <CompanyLogo src={sub.logo} alt={sub.company} />}
+      {sub.logo && (
+        <OptionalLink href={sub.companyUrl} className="shrink-0">
+          <CompanyLogo src={sub.logo} alt={sub.company} />
+        </OptionalLink>
+      )}
     </div>
   );
 }
@@ -100,12 +114,16 @@ export function ExperienceEntry({ role, techStackLabel, statusLabel, aiToolLabel
             </MetaText>
           </h3>
           {role.company && (
-            <p className="mt-0.5 text-sm text-foreground/80">{role.company}</p>
+            <p className="mt-0.5 text-sm text-foreground/80">
+              <OptionalLink href={role.companyUrl} className="hover:underline">{role.company}</OptionalLink>
+            </p>
           )}
           {role.bullets && <BulletList bullets={role.bullets} />}
         </div>
         {role.logo && (
-          <CompanyLogo src={role.logo} alt={role.company ?? role.title} size={role.logoSize} />
+          <OptionalLink href={role.companyUrl} className="shrink-0">
+            <CompanyLogo src={role.logo} alt={role.company ?? role.title} size={role.logoSize} />
+          </OptionalLink>
         )}
       </div>
 

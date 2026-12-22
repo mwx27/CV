@@ -3,6 +3,7 @@ import type { CVData, CVSubRole } from "@/content/types";
 import { s } from "../styles";
 import { Bullet } from "./Bullet";
 import { ChipIcon } from "./icons";
+import { OptionalLink } from "./OptionalLink";
 
 /** The three per-entry labels threaded through the role components. */
 export type RoleLabels = Pick<CVData["labels"], "techStack" | "status" | "aiTool">;
@@ -13,7 +14,10 @@ export function SubRoleView({ sub, labels }: { sub: CVSubRole; labels: RoleLabel
       <View style={s.subRoleHeader}>
         <View style={{ flex: 1 }}>
           <Text>
-            <Text style={s.subRoleCompany}>{sub.company}{sub.period ? " " : ""}</Text>
+            <Text style={s.subRoleCompany}>
+              <OptionalLink src={sub.companyUrl} style={s.companyLink}>{sub.company}</OptionalLink>
+              {sub.period ? " " : ""}
+            </Text>
             {sub.period && <Text style={s.subRolePeriod}>({sub.period})</Text>}
           </Text>
           {sub.details && sub.details.length > 0 && (
@@ -40,7 +44,11 @@ export function SubRoleView({ sub, labels }: { sub: CVSubRole; labels: RoleLabel
             </View>
           )}
         </View>
-        {sub.logo && <Image src={sub.logo} style={s.logo} />}
+        {sub.logo && (
+          <OptionalLink src={sub.companyUrl} style={s.logoLink}>
+            <Image src={sub.logo} style={s.logo} />
+          </OptionalLink>
+        )}
       </View>
     </View>
   );

@@ -53,16 +53,18 @@ export const cvEn: CVData = {
   aiItExperience: [
     {
       title: "Mobile app engineer",
-      company: "Xfaang software house",
+      company: "Xfaang sp. z o.o.",
+      companyUrl: "https://xfaang.com",
       logo: "/logos/xfaang.png",
       period: "09.2025 – present",
       employmentType: "full time / part time",
       subRoles: [
         {
           company: "Carternity — AI garage buddy for DIY car repair",
+          companyUrl: "https://carternity.com",
           logo: "/logos/carternity.png",
           period: "04.2026 – 08.2026",
-          details: ["delegated from Xfaang", "client: Carternity startup", "Android, iOS"],
+          details: ["delegated from Xfaang", "Android, iOS"],
           bullets: [
             "AI chat reply blocks (checklist, multiple choice, links, media), own Markdown renderer",
             "VIN scan with the camera (ML Kit OCR + torch), decoded specs prefilled with a preview",
@@ -76,6 +78,7 @@ export const cvEn: CVData = {
         },
         {
           company: "CallNinja — AI call screening for seniors' caregivers",
+          companyUrl: "https://callninja.io",
           logo: "/logos/callninja.png",
           period: "04.2026 – 06.2026",
           details: ["in-house Xfaang product", "iOS"],
@@ -105,6 +108,7 @@ export const cvEn: CVData = {
         },
         {
           company: "TasteRay — personalized movie/TV recommendations",
+          companyUrl: "https://www.tasteray.com",
           logo: "/logos/tasteray.png",
           period: "11.2025 – present",
           details: ["delegated from Xfaang", "public product", "Android, iOS"],
@@ -123,6 +127,7 @@ export const cvEn: CVData = {
         },
         {
           company: "ReCloth — virtual wardrobe with AI assistant",
+          companyUrl: "https://www.recloth.io",
           logo: "/logos/recloth.png",
           period: "10.2025",
           details: ["in-house Xfaang product", "Android"],
@@ -154,7 +159,8 @@ export const cvEn: CVData = {
     },
     {
       title: "Systems engineer",
-      company: "MT Silesia",
+      company: "MT Silesia sp. z o.o.",
+      companyUrl: "https://mt-silesia.com",
       logo: "/logos/mt-silesia.png",
       period: "08.2026 – 12.2026",
       employmentType: "half time",
@@ -166,7 +172,7 @@ export const cvEn: CVData = {
       subRoles: [
         {
           company: "MobileRoads — multi-tenant telematics and fleet management platform for trucks",
-          details: ["MT Silesia product", "web + mobile"],
+          details: ["in-house MT Silesia product", "web, Android in-cab app"],
           bullets: [
             "Hand-coded (no AI) maintenance of the legacy system",
             "Rewrote the legacy system in a 3-person team — from the stack choice to TLV data from truck PLCs in tests",
@@ -178,7 +184,7 @@ export const cvEn: CVData = {
         },
         {
           company: "ConfigTool — remote PLC configuration for trucks",
-          details: ["MT Silesia product", "Windows desktop app"],
+          details: ["in-house MT Silesia tool", "Windows"],
           bullets: [
             "Took over the product from a departing engineer",
             "Documented the desktop app and drafted requirements for its React Native successor",
@@ -192,7 +198,8 @@ export const cvEn: CVData = {
   itExperience: [
     {
       title: "Mobile app engineer",
-      company: "Nexus (mobile app for Android/iOS)",
+      company: "Project Nexus Germany GmbH",
+      companyUrl: "https://www.projectnexus.app/",
       logo: "/logos/nexus.png",
       period: "12.2024 – 09.2025",
       employmentType: "part time",
@@ -207,12 +214,13 @@ export const cvEn: CVData = {
     },
     {
       title: "Mobile app engineer",
-      company: "Empatify (mobile app for Android/iOS)",
+      company: "Empatify sp. z o.o.",
+      companyUrl: "https://empatify.pl",
       logo: "/logos/empatify.png",
       period: "06.2023 – 07.2025",
       employmentType: "part time",
       bullets: [
-        "Architecture refactor from flat root to `src/` (components, hooks, types, styles), `shared/` extracted from duplicates, design-system centralization",
+        "Refactored a flat root into `src/`, extracted `shared/` from duplicates, centralized the design system",
         "Profile/Settings: account screen, deletion modal, notifications switch with Firestore consent",
         "Discover: three sections (Education, Exercises, Tools), categorized feelings and needs lists",
         "Journal: compass/conflict/training context unified via `SessionSimplified` type, entry deletion with confirmation",
@@ -221,13 +229,15 @@ export const cvEn: CVData = {
     },
     {
       title: "Frontend web3 engineer",
+      company: "Web3 Software OÜ",
+      companyUrl: "https://web3software.dev",
       period: "01.2022 – 12.2024",
+      employmentType: "part time / full time",
       subRoles: [
         {
           company: "SpartaDEX",
           logo: "/logos/spartadex.png",
           period: "08.2023 – 12.2024",
-          details: ["full time"],
           bullets: [
             "Owned all FE apps including: gamified DEX, launchpad, landing page, and others",
             "Implementation of strategic changes, i.e. dex aggregator, multi-chain support, bridge, liquidity migration…",
@@ -266,7 +276,8 @@ export const cvEn: CVData = {
     },
     {
       title: "Software engineer",
-      company: "4Dustry",
+      company: "4Dustry sp. z o.o.",
+      companyUrl: "https://www.4dustry.com",
       logo: "/logos/4dustry.png",
       period: "01.2022 – 06.2023",
       bullets: [
@@ -314,6 +325,7 @@ export const cvEn: CVData = {
     {
       title: "Piping designer / automation specialist / Mechanical engineer",
       company: "ILF Consulting Engineers",
+      companyUrl: "https://www.ilf.com/pl/",
       logo: "/logos/ilf.png",
       logoSize: "lg",
       period: "2018 – 2021",
@@ -329,6 +341,7 @@ export const cvEn: CVData = {
     {
       title: "R&D Engineer",
       company: "R&D project of multifuel barrel-type HCCI engine, WUT",
+      companyUrl: "https://eng.pw.edu.pl/News/Ecology-and-cutting-edge-technology-the-new-engine-of-a-WUT-team",
       logo: "/logos/wut.png",
       logoSize: "lg",
       period: "2016 – 2017",

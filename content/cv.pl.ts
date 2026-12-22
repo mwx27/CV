@@ -53,16 +53,18 @@ export const cvPl: CVData = {
   aiItExperience: [
     {
       title: "Inżynier aplikacji mobilnych",
-      company: "Xfaang",
+      company: "Xfaang sp. z o.o.",
+      companyUrl: "https://xfaang.com",
       logo: "/logos/xfaang.png",
       period: "09.2025 – obecnie",
       employmentType: "pełny etat / część etatu",
       subRoles: [
         {
           company: "Carternity — asystent AI do samodzielnych napraw samochodu",
+          companyUrl: "https://carternity.com",
           logo: "/logos/carternity.png",
           period: "04.2026 – 08.2026",
-          details: ["oddelegowanie z Xfaang", "klient: startup Carternity", "Android, iOS"],
+          details: ["oddelegowanie z Xfaang", "Android, iOS"],
           bullets: [
             "Bloki odpowiedzi czatu AI (checklista, wielokrotny wybór, linki, media), własny renderer Markdown",
             "Skan VIN aparatem (OCR ML Kit + latarka), dekodowanie i wypełnienie danych auta z podglądem",
@@ -76,6 +78,7 @@ export const cvPl: CVData = {
         },
         {
           company: "CallNinja — AI filtrujące połączenia seniorów, dla opiekunów",
+          companyUrl: "https://callninja.io",
           logo: "/logos/callninja.png",
           period: "04.2026 – 06.2026",
           details: ["produkt wewnętrzny Xfaang", "iOS"],
@@ -105,6 +108,7 @@ export const cvPl: CVData = {
         },
         {
           company: "TasteRay — personalizowane rekomendacje filmów/seriali",
+          companyUrl: "https://www.tasteray.com",
           logo: "/logos/tasteray.png",
           period: "11.2025 – obecnie",
           details: ["oddelegowanie z Xfaang", "produkt publiczny", "Android, iOS"],
@@ -123,6 +127,7 @@ export const cvPl: CVData = {
         },
         {
           company: "ReCloth — wirtualna szafa z asystentem AI",
+          companyUrl: "https://www.recloth.io",
           logo: "/logos/recloth.png",
           period: "10.2025",
           details: ["produkt wewnętrzny Xfaang", "Android"],
@@ -154,7 +159,8 @@ export const cvPl: CVData = {
     },
     {
       title: "Systems engineer",
-      company: "MT Silesia",
+      company: "MT Silesia sp. z o.o.",
+      companyUrl: "https://mt-silesia.com",
       logo: "/logos/mt-silesia.png",
       period: "08.2026 – 12.2026",
       employmentType: "pół etatu",
@@ -166,7 +172,7 @@ export const cvPl: CVData = {
       subRoles: [
         {
           company: "MobileRoads — platforma multi-tenant do telematyki i zarządzania flotą ciężarówek",
-          details: ["produkt MT Silesia", "web + mobile"],
+          details: ["produkt wewnętrzny MT Silesia", "web, aplikacja kabinowa na Androida"],
           bullets: [
             "Utrzymanie systemu legacy z kodem pisanym ręcznie, bez AI",
             "Przepisanie systemu w 3-osobowym zespole — od wyboru technologii po dane TLV ze sterowników PLC w testach",
@@ -178,7 +184,7 @@ export const cvPl: CVData = {
         },
         {
           company: "ConfigTool — zdalna konfiguracja sterowników PLC w ciężarówkach",
-          details: ["produkt MT Silesia", "aplikacja desktopowa Windows"],
+          details: ["narzędzie wewnętrzne MT Silesia", "Windows"],
           bullets: [
             "Przejęcie produktu od odchodzącego inżyniera",
             "Dokumentacja aplikacji desktopowej i szkic wymagań jej następcy w React Native",
@@ -192,7 +198,8 @@ export const cvPl: CVData = {
   itExperience: [
     {
       title: "Inżynier aplikacji mobilnych",
-      company: "Nexus (aplikacja mobilna na Android/iOS)",
+      company: "Project Nexus Germany GmbH",
+      companyUrl: "https://www.projectnexus.app/",
       logo: "/logos/nexus.png",
       period: "12.2024 – 09.2025",
       employmentType: "część etatu",
@@ -207,12 +214,13 @@ export const cvPl: CVData = {
     },
     {
       title: "Inżynier aplikacji mobilnych",
-      company: "Empatify (aplikacja mobilna na Android/iOS)",
+      company: "Empatify sp. z o.o.",
+      companyUrl: "https://empatify.pl",
       logo: "/logos/empatify.png",
       period: "06.2023 – 07.2025",
       employmentType: "część etatu",
       bullets: [
-        "Refactor z płaskiego top-levelu do `src/` (komponenty, hooks, typy, style), wydzielenie `shared/` z duplikatów, centralizacja design systemu",
+        "Refactor płaskiej struktury do `src/`, wydzielenie `shared/` z duplikatów, centralizacja design systemu",
         "Profil/Ustawienia: ekran konta, usunięcie konta, switch powiadomień ze zgodą w Firestore",
         "Odkrywaj: trzy sekcje (Edukacja, Ćwiczenia, Narzędzia), listy uczuć i potrzeb z kategoryzacją",
         "Dziennik: kontekst compass/konflikt/trening w typie `SessionSimplified`, usuwanie wpisów z potwierdzeniem",
@@ -221,13 +229,15 @@ export const cvPl: CVData = {
     },
     {
       title: "Inżynier frontend web3",
+      company: "Web3 Software OÜ",
+      companyUrl: "https://web3software.dev",
       period: "01.2022 – 12.2024",
+      employmentType: "część etatu / pełny etat",
       subRoles: [
         {
           company: "SpartaDEX",
           logo: "/logos/spartadex.png",
           period: "08.2023 – 12.2024",
-          details: ["pełny etat"],
           bullets: [
             "Odpowiedzialność za wszystkie aplikacje FE: gamified DEX, launchpad, landing page i inne",
             "Implementacja zmian strategicznych: agregator DEX, multi-chain, bridge, migracja płynności…",
@@ -266,7 +276,8 @@ export const cvPl: CVData = {
     },
     {
       title: "Inżynier oprogramowania",
-      company: "4Dustry",
+      company: "4Dustry sp. z o.o.",
+      companyUrl: "https://www.4dustry.com",
       logo: "/logos/4dustry.png",
       period: "01.2022 – 06.2023",
       bullets: [
@@ -314,6 +325,7 @@ export const cvPl: CVData = {
     {
       title: "Projektant rurociągów / specjalista ds. automatyzacji / inżynier mechanik",
       company: "ILF Consulting Engineers",
+      companyUrl: "https://www.ilf.com/pl/",
       logo: "/logos/ilf.png",
       logoSize: "lg",
       period: "2018 – 2021",
@@ -329,6 +341,7 @@ export const cvPl: CVData = {
     {
       title: "Inżynier R&D",
       company: "Projekt R&D wielopaliwowego silnika beczkowego HCCI, PW",
+      companyUrl: "https://eng.pw.edu.pl/News/Ecology-and-cutting-edge-technology-the-new-engine-of-a-WUT-team",
       logo: "/logos/wut.png",
       logoSize: "lg",
       period: "2016 – 2017",
