@@ -8,7 +8,17 @@ function InlineLine({ text }: { text: string }) {
   return (
     <>
       {spans.map((s, i) =>
-        s.bold ? (
+        s.href ? (
+          <a
+            key={i}
+            href={s.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`underline decoration-1 underline-offset-2 hover:text-accent transition-colors${s.bold ? " font-bold" : ""}`}
+          >
+            {s.text}
+          </a>
+        ) : s.bold ? (
           <strong key={i} className="font-bold">
             {s.text}
           </strong>
@@ -36,7 +46,10 @@ export function Header({ data }: { data: CVData }) {
           <span>{data.name.first}</span>{" "}
           <span className="text-accent">{data.name.last}</span>
         </h1>
-        <div className="mt-3 text-sm sm:text-[15px] leading-snug text-foreground/90 space-y-0.5">
+        <p className="mt-2 text-lg sm:text-xl leading-snug">
+          <InlineLine text={data.headline} />
+        </p>
+        <div className="mt-2 text-sm sm:text-[15px] leading-snug text-foreground/90 space-y-0.5">
           {data.tagline.map((line, i) => (
             <p key={i}>
               <InlineLine text={line} />

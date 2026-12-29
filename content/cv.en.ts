@@ -2,12 +2,11 @@ import type { CVData } from "./types";
 
 export const cvEn: CVData = {
   name: { first: "Maciej", last: "Wojda" },
+  headline: "**Software engineer** • MSc in Power Engineering",
   tagline: [
-    "Open minded, ambitious engineer with strong **passion** for programming.",
-    "With **problems solving** approach, not afraid of challenges.",
-    "**Proactive**, highly involved and motivated. Creative, visionary.",
-    "Enthusiast of **clean code** and modern technologies.",
-    "Participated in over **40** IT projects from various industries.",
+    "From scratch or from cryptic legacy, I make products release-ready.",
+    "Over 50 projects since 2013, including mobile apps, AI, automation, web3 and telematics.",
+    "Author of [**honest-docs**](https://github.com/mwx27/ai-kit/tree/main/plugins/honest-docs), an open-source Claude Code plugin that keeps docs truthful.",
   ],
   photo: "/photo.png",
   contact: [

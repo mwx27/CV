@@ -56,6 +56,8 @@ export interface CVSkills {
 
 export interface CVData {
   name: { first: string; last: string };
+  /** Job title line shown under the name, larger than the tagline. Supports **bold**. */
+  headline: string;
   tagline: string[];
   photo: string;
   contact: CVLink[];

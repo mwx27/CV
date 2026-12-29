@@ -2,12 +2,11 @@ import type { CVData } from "./types";
 
 export const cvPl: CVData = {
   name: { first: "Maciej", last: "Wojda" },
+  headline: "**Inżynier oprogramowania** • magister inżynier energetyk",
   tagline: [
-    "Otwarty, ambitny inżynier z silną **pasją** do programowania.",
-    "Nastawiony na **rozwiązywanie problemów**, nie boi się wyzwań.",
-    "**Proaktywny**, mocno zaangażowany i zmotywowany. Kreatywny, z wizją.",
-    "Entuzjasta **czystego kodu** i nowoczesnych technologii.",
-    "Uczestniczył w ponad **40** projektach IT w różnych branżach.",
+    "Tworzę produkty gotowe do wydania, od zera lub z zawiłego legacy.",
+    "Ponad 50 projektów od 2013, m.in. aplikacje mobilne, AI, automatyzacje, web3, telematyka.",
+    "Autor [**honest-docs**](https://github.com/mwx27/ai-kit/tree/main/plugins/honest-docs), wtyczki open source do Claude Code dbającej o rzetelność dokumentacji.",
   ],
   photo: "/photo.png",
   contact: [

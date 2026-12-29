@@ -67,6 +67,8 @@ function formatCV(cv: CVData, lang: string): string {
     lines.push(`- ${c.icon}: ${c.label} (${c.href})`);
   }
 
+  lines.push(`Headline: ${stripBold(cv.headline)}`);
+
   lines.push(`\n## Tagline\n`);
   for (const t of cv.tagline) {
     lines.push(`- ${stripBold(t)}`);
