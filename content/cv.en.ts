@@ -2,7 +2,7 @@ import type { CVData } from "./types";
 
 export const cvEn: CVData = {
   name: { first: "Maciej", last: "Wojda" },
-  headline: "**Software engineer** • MSc in Power Engineering",
+  headline: "**Software Engineer** • MSc in Power Engineering",
   tagline: [
     "From scratch or from cryptic legacy, I make products release-ready.",
     "Over 50 projects since 2013, including mobile apps, AI, automation, web3 and telematics.",
@@ -11,17 +11,17 @@ export const cvEn: CVData = {
   photo: "/photo.png",
   contact: [
     { label: "+48 519-727-145", href: "tel:+48519727145", icon: "phone" },
-    { label: "maciej@wojda.tech", href: "mailto:maciej@wojda.tech", icon: "email" },
+    { label: "mwx27@protonmail.com", href: "mailto:mwx27@protonmail.com", icon: "email" },
     { label: "github.com/mwx27", href: "https://github.com/mwx27", icon: "github" },
     { label: "linkedin.com/in/maciej-wojda", href: "https://linkedin.com/in/maciej-wojda", icon: "linkedin" },
   ],
   sections: {
     aiItExperience: "AI-Native Software Engineering",
-    itExperience: "Software Engineering",
+    itExperience: "Hand-Coded Software Engineering",
     engineeringExperience: "Earlier Engineering Experience",
     education: "Education",
     skills: "Skills Summary",
-    hobby: "No-Code Hobby",
+    hobby: "Hobbies (away from code)",
   },
   labels: {
     techStack: "Tech stack:",
@@ -50,7 +50,7 @@ export const cvEn: CVData = {
     "I create products fast by directing AI agents, preserving high quality — maintainable by a human, never addicted to AI, token-efficient by design.",
   aiItExperience: [
     {
-      title: "Mobile app engineer",
+      title: "Mobile App Engineer",
       company: "Xfaang sp. z o.o.",
       companyUrl: "https://xfaang.com",
       logo: "/logos/xfaang.png",
@@ -138,7 +138,7 @@ export const cvEn: CVData = {
       ],
     },
     {
-      title: "Systems engineer",
+      title: "Systems Engineer",
       company: "MT Silesia sp. z o.o.",
       companyUrl: "https://mt-silesia.com",
       logo: "/logos/mt-silesia.png",
@@ -178,7 +178,7 @@ export const cvEn: CVData = {
   ],
   itExperience: [
     {
-      title: "Mobile app engineer",
+      title: "Mobile App Engineer",
       company: "Project Nexus Germany GmbH",
       companyUrl: "https://www.projectnexus.app/",
       logo: "/logos/nexus.png",
@@ -186,7 +186,7 @@ export const cvEn: CVData = {
       employmentType: "part time",
       bullets: [
         "Brought a project frozen for over a year to near-production state",
-        "Merged the abandoned original version and a pivot, migration from Expo SDK 46/51 through 52,53 to 54, breaking-change fixes, npm package patches, internal release: APK + TestFlight, OTA updates",
+        "Merged the abandoned original version and a pivot, migration from Expo SDK 46/51 through 52, 53 to 54, breaking-change fixes, npm package patches, internal release: APK + TestFlight, OTA updates",
         "Co-built new Strapi backend from FE side — swapped mocks: crypto / RE / watchlist / portfolio",
         "Rewrote auth: signup, KYC, auto-login, biometrics, Redux state reset on logout",
         "Dev/prod API toggle hidden behind a feature flag",
@@ -194,22 +194,22 @@ export const cvEn: CVData = {
       techStack: "React Native + Expo, TypeScript, Redux Toolkit + redux-persist, Sentry, Strapi (BE)",
     },
     {
-      title: "Mobile app engineer",
+      title: "Mobile App Engineer",
       company: "Empatify sp. z o.o.",
       companyUrl: "https://empatify.pl",
       logo: "/logos/empatify.png",
       period: "06.2023 – 07.2025",
       employmentType: "part time",
       bullets: [
-        "Refactored a flat root into `src/`, extracted `shared/` from duplicates, centralized the design system",
+        "Refactored a flat root into src/, extracted shared/ from duplicates, centralized the design system",
         "Profile/Settings: account screen, deletion modal, notifications switch with Firestore consent",
         "Discover: three sections (Education, Exercises, Tools), categorized feelings and needs lists",
-        "Journal: compass/conflict/training context unified via `SessionSimplified` type, entry deletion with confirmation",
+        "Journal: compass/conflict/training context unified via SessionSimplified type, entry deletion with confirmation",
       ],
       techStack: "React Native + Expo, TypeScript, expo-router, Recoil + recoil-persist, Firebase (Auth + Firestore), i18next, Sentry, SQLite",
     },
     {
-      title: "Frontend web3 engineer",
+      title: "Frontend Web3 Engineer",
       company: "Web3 Software OÜ",
       companyUrl: "https://web3software.dev",
       period: "01.2022 – 12.2024",
@@ -238,8 +238,7 @@ export const cvEn: CVData = {
           period: "08.2022 – 06.2023",
           bullets: [
             "Gaming platform & landing/launcher page development, working in team",
-            "Active contribution to UI/UX concepts, brainstorming about clean coding standards",
-            "Mentoring for junior engineers about projects and best practices",
+            "Contribution to UI/UX concepts and clean coding standards, mentoring juniors on projects and best practices",
           ],
         },
         {
@@ -247,8 +246,7 @@ export const cvEn: CVData = {
           logo: "/logos/starterra.png",
           period: "01–06.2022",
           bullets: [
-            "Maintenance & development of IDO Launchpad",
-            "Responsibility for best content quality",
+            "Maintenance & development of IDO Launchpad, responsibility for best content quality",
           ],
         },
       ],
@@ -256,7 +254,7 @@ export const cvEn: CVData = {
         "React + Next.js, Vite, TypeScript, JavaScript, WAGMI, Ethers, React Query, Jotai, Docker, NestJS, Radix UI, Tailwind CSS, Styled Components, SASS/SCSS",
     },
     {
-      title: "Software engineer",
+      title: "Software Engineer",
       company: "4Dustry sp. z o.o.",
       companyUrl: "https://www.4dustry.com",
       logo: "/logos/4dustry.png",
@@ -269,8 +267,9 @@ export const cvEn: CVData = {
       techStack: "JavaScript + Node.JS, VB.Net, VBA, Batch Script, Google Cloud, AWS, Windows Server",
     },
     {
-      title: "Freelance and smaller projects",
+      title: "Freelance and Smaller Projects",
       period: "2018 – 2023",
+      pdfPageBreakBefore: true,
       subRolesLayout: "columns",
       subRoles: [
         {
@@ -297,7 +296,7 @@ export const cvEn: CVData = {
   ],
   engineeringExperience: [
     {
-      title: "Piping designer / automation specialist / Mechanical engineer",
+      title: "Piping Designer / Automation Specialist / Mechanical Engineer",
       company: "ILF Consulting Engineers",
       companyUrl: "https://www.ilf.com/pl/",
       logo: "/logos/ilf.png",
@@ -362,10 +361,10 @@ export const cvEn: CVData = {
   },
   skills: {
     other: "Algorithms, data structures, cryptography, patience and resilience for problems and cryptic legacy code",
-    soft: "Analytical thinking, creativity, fast adaptation to changing conditions, tasks prioritizing, responsibility, decisiveness, communication, empathy",
+    soft: "Analytical thinking, fast adaptation, prioritization, responsibility, decisiveness, communication, empathy",
     languages: "English (advanced C1), Spanish (elementary), German (elementary)",
   },
   hobbies: "Skiing, skating, rollerblading",
   gdprNotice:
-    "I agree to the processing of personal data provided in this document for realising the recruitment process pursuant to the Personal Data Protection Act of 10 May 2018 (Journal of Laws 2018, item 1000) and in agreement with Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation).",
+    "I consent to the processing of my personal data contained in this CV for the purposes of current and future recruitment processes.",
 };

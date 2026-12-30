@@ -5,10 +5,10 @@ export function EntryCard({
   children: React.ReactNode;
   density?: "default" | "compact";
 }) {
-  const spacing = density === "compact" ? "pb-4 mb-4" : "pb-5 mb-5";
+  const spacing = density === "compact" ? "mb-4" : "border-b border-accent pb-5 mb-5 last:border-b-0";
   return (
     <article
-      className={`border-b border-accent ${spacing} last:border-b-0 last:mb-0`}
+      className={`${spacing} last:mb-0`}
     >
       {children}
     </article>

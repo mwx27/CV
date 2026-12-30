@@ -2,17 +2,16 @@ import { Link, Text } from "@react-pdf/renderer";
 import { parseInline } from "@/content/inline";
 import { s } from "../styles";
 
-export function InlineText({ text, accentLinks }: { text: string; accentLinks?: boolean }) {
+export function InlineText({ text }: { text: string }) {
   return (
     <>
       {parseInline(text).map((sp, i) => {
-        const weight = sp.bold ? { fontWeight: 700 as const } : {};
         return sp.href ? (
-          <Link key={i} src={sp.href} style={accentLinks ? s.accentLink : [s.inlineLink, weight]}>
+          <Link key={i} src={sp.href} style={s.accentLink}>
             {sp.text}
           </Link>
         ) : (
-          <Text key={i} style={weight}>
+          <Text key={i} style={sp.bold ? { fontWeight: 700 } : {}}>
             {sp.text}
           </Text>
         );

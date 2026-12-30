@@ -20,11 +20,12 @@ export function CVPage({
 }) {
   const experienceSections: {
     title: string;
+    titleNote?: string;
     roles: CVData["aiItExperience"];
     intro?: string;
   }[] = [
-    { title: data.sections.aiItExperience, roles: data.aiItExperience, intro: data.aiIntro },
-    { title: data.sections.itExperience, roles: data.itExperience },
+    { title: data.sections.aiItExperience, titleNote: data.sections.aiItExperienceNote, roles: data.aiItExperience, intro: data.aiIntro },
+    { title: data.sections.itExperience, titleNote: data.sections.itExperienceNote, roles: data.itExperience },
     { title: data.sections.engineeringExperience, roles: data.engineeringExperience },
   ];
 
@@ -43,11 +44,11 @@ export function CVPage({
       <Header data={data} />
       <ContactBar data={data} />
 
-      {experienceSections.map((s) => (
-        <MainSection key={s.title} title={s.title} intro={s.intro}>
-          {s.roles.map((role, i) => (
+      {experienceSections.map((s, i) => (
+        <MainSection key={i} title={s.title} titleNote={s.titleNote} intro={s.intro}>
+          {s.roles.map((role, j) => (
             <ExperienceEntry
-              key={i}
+              key={j}
               role={role}
               techStackLabel={data.labels.techStack}
               aiToolLabel={data.labels.aiTool}
@@ -67,10 +68,6 @@ export function CVPage({
       <MainSection title={data.sections.hobby}>
         <p className="text-sm">{data.hobbies}</p>
       </MainSection>
-
-      <footer className="mt-10 text-[10px] leading-snug text-muted">
-        {data.gdprNotice}
-      </footer>
     </main>
   );
 }

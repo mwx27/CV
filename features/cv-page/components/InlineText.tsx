@@ -1,23 +1,19 @@
 import { parseInline } from "@/content/inline";
 
-export function InlineText({ text, accentLinks }: { text: string; accentLinks?: boolean }) {
+export function InlineText({ text }: { text: string }) {
   return (
     <>
-      {parseInline(text).map((s, i) =>
+      {parseInline(text).map((s, i, spans) =>
         s.href ? (
           <a
             key={i}
             href={s.href}
             target="_blank"
             rel="noopener noreferrer"
-            className={
-              accentLinks
-                ? "font-semibold text-accent hover:underline"
-                : `underline decoration-1 underline-offset-2 hover:text-accent transition-colors${s.bold ? " font-bold" : ""}`
-            }
+            className="font-semibold text-accent hover:underline"
           >
             {s.text}
-            {accentLinks && " ↗"}
+            {i === spans.length - 1 && " ↗"}
           </a>
         ) : s.bold ? (
           <strong key={i} className="font-bold">

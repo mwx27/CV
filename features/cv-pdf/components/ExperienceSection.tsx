@@ -9,12 +9,14 @@ import type { RoleLabels } from "./SubRoleView";
 /** A titled experience block: section heading followed by its list of roles. */
 export function ExperienceSection({
   title,
+  titleNote,
   intro,
   roles,
   labels,
   origin,
 }: {
   title: string;
+  titleNote?: string;
   intro?: string;
   roles: CVRole[];
   labels: RoleLabels;
@@ -22,7 +24,10 @@ export function ExperienceSection({
 }) {
   return (
     <>
-      <Text style={intro ? [s.sectionTitle, s.sectionTitleFlush] : s.sectionTitle}>{title}</Text>
+      <Text style={intro ? [s.sectionTitle, s.sectionTitleFlush] : s.sectionTitle}>
+        {title}
+        {titleNote ? <Text style={s.sectionTitleNote}> ({titleNote})</Text> : null}
+      </Text>
       {intro ? (
         <Text style={s.sectionIntro}>
           <InlineText text={intro} />

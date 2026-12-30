@@ -16,5 +16,9 @@ export function ensureFontsRegistered(origin: string) {
     family: "BebasNeuePL",
     fonts: [{ src: `${origin}/fonts/BebasNeue-Regular.ttf`, fontWeight: 400 }],
   });
+  Font.register({
+    family: "Antonio",
+    fonts: [{ src: `${origin}/fonts/Antonio-300.ttf`, fontWeight: 300 }],
+  });
   fontsRegistered = true;
 }

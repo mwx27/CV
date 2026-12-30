@@ -74,39 +74,22 @@ export function CVDocument({
           ))}
         </View>
 
-        <ExperienceSection title={data.sections.aiItExperience} intro={data.aiIntro} roles={data.aiItExperience} labels={data.labels} origin={origin} />
-      </Page>
-
-      <Page size="A4" style={s.page}>
-        <ExperienceSection title={data.sections.itExperience} roles={data.itExperience} labels={data.labels} origin={origin} />
-      </Page>
-
-      <Page size="A4" style={s.page}>
+        <ExperienceSection title={data.sections.aiItExperience} titleNote={data.sections.aiItExperienceNote} intro={data.aiIntro} roles={data.aiItExperience} labels={data.labels} origin={origin} />
+        <ExperienceSection title={data.sections.itExperience} titleNote={data.sections.itExperienceNote} roles={data.itExperience} labels={data.labels} origin={origin} />
         <ExperienceSection title={data.sections.engineeringExperience} roles={data.engineeringExperience} labels={data.labels} origin={origin} />
 
         <Text style={s.sectionTitle}>{data.sections.education}</Text>
-        {data.education.map((e) => (
-          <View key={e.degree + e.school} style={s.entry} wrap={false}>
+        {data.education.map((e, i) => (
+          <View key={e.degree + e.school} style={i < data.education.length - 1 ? s.entryPlain : {}} wrap={false}>
             <Text style={s.roleTitle}>
               {e.degree}, {e.school} <Text style={s.rolePeriod}>{e.period}</Text>
             </Text>
-            {e.details?.map((d, i) => <Text key={i} style={{ marginTop: 1, fontSize: 9 }}>{d}</Text>)}
+            {e.details?.map((d, j) => <Text key={j} style={{ marginTop: 1, fontSize: 9 }}>{d}</Text>)}
           </View>
         ))}
-        <View style={[s.entry, s.entryLast]} wrap={false}>
-          <Text style={s.roleTitle}>
-            {data.otherEducation.title} <Text style={s.rolePeriod}>{data.otherEducation.period}</Text>
-          </Text>
-          {data.otherEducation.items.map((it, i) => (
-            <Text key={i} style={{ marginTop: 1, fontSize: 9 }}>
-              {it.prefix ? `${it.prefix} ` : ""}
-              {it.href ? <Link src={it.href} style={s.contactItem}>{it.label}</Link> : it.label}
-            </Text>
-          ))}
-        </View>
 
         <Text style={s.sectionTitle}>{data.sections.skills}</Text>
-        <View style={s.entry}>
+        <View style={s.entryPlain}>
           <Text style={s.roleTitle}>{data.labels.skillsTechStack}</Text>
           <Text style={s.skillLegend}>
             <Text style={{ fontWeight: 700 }}>{data.labels.skillsLegendLabel}: </Text>
@@ -130,15 +113,15 @@ export function CVDocument({
             </View>
           ))}
         </View>
-        <View style={s.entry}>
+        <View style={s.entryPlain}>
           <Text style={s.roleTitle}>{data.labels.skillsOther}</Text>
           <Text style={[s.skillValue, { marginLeft: 10 }]}>{data.skills.other}</Text>
         </View>
-        <View style={s.entry}>
+        <View style={s.entryPlain}>
           <Text style={s.roleTitle}>{data.labels.skillsSoft}</Text>
           <Text style={[s.skillValue, { marginLeft: 10 }]}>{data.skills.soft}</Text>
         </View>
-        <View style={[s.entry, s.entryLast]}>
+        <View>
           <Text style={s.roleTitle}>{data.labels.skillsLanguages}</Text>
           <Text style={[s.skillValue, { marginLeft: 10 }]}>{data.skills.languages}</Text>
         </View>

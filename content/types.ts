@@ -64,7 +64,9 @@ export interface CVData {
   contact: CVLink[];
   sections: {
     aiItExperience: string;
+    aiItExperienceNote?: string;
     itExperience: string;
+    itExperienceNote?: string;
     engineeringExperience: string;
     education: string;
     skills: string;
@@ -91,6 +93,7 @@ export interface CVData {
   itExperience: CVRole[];
   engineeringExperience: CVRole[];
   education: CVEducationEntry[];
+  /** Chat knowledge only: deliberately not shown on the page or in the PDF. */
   otherEducation: { title: string; period: string; items: CVOtherItem[] };
   skills: CVSkills;
   hobbies: string;

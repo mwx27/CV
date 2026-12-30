@@ -11,9 +11,9 @@ export function Bullet({ text }: { text: string }) {
       <Text style={s.bulletDot}>•</Text>
       <View style={s.bulletContent}>
         <Text style={s.bulletText}>
-          <InlineText text={text} accentLinks />
+          <InlineText text={text} />
         </Text>
-        {endsWithLink && <ExternalLinkIcon size={7} color={ACCENT} />}
+        {endsWithLink && <ExternalLinkIcon size={7} color={ACCENT} strokeWidth={2} />}
       </View>
     </View>
   );

@@ -2,7 +2,7 @@ import type { CVData } from "./types";
 
 export const cvPl: CVData = {
   name: { first: "Maciej", last: "Wojda" },
-  headline: "**Inżynier oprogramowania** • magister inżynier energetyk",
+  headline: "**Inżynier oprogramowania** • Magister inżynier energetyk",
   tagline: [
     "Tworzę produkty gotowe do wydania, od zera lub z zawiłego legacy.",
     "Ponad 50 projektów od 2013, m.in. aplikacje mobilne, AI, automatyzacje, web3, telematyka.",
@@ -11,13 +11,15 @@ export const cvPl: CVData = {
   photo: "/photo.png",
   contact: [
     { label: "+48 519-727-145", href: "tel:+48519727145", icon: "phone" },
-    { label: "maciej@wojda.tech", href: "mailto:maciej@wojda.tech", icon: "email" },
+    { label: "mwx27@protonmail.com", href: "mailto:mwx27@protonmail.com", icon: "email" },
     { label: "github.com/mwx27", href: "https://github.com/mwx27", icon: "github" },
     { label: "linkedin.com/in/maciej-wojda", href: "https://linkedin.com/in/maciej-wojda", icon: "linkedin" },
   ],
   sections: {
-    aiItExperience: "Inżynieria Oprogramowania oparta na AI",
+    aiItExperience: "Inżynieria Oprogramowania",
+    aiItExperienceNote: "oparta na AI",
     itExperience: "Inżynieria Oprogramowania",
+    itExperienceNote: "kod pisany ręcznie",
     engineeringExperience: "Wcześniejsze Doświadczenie Inżynierskie",
     education: "Wykształcenie",
     skills: "Podsumowanie Umiejętności",
@@ -138,7 +140,7 @@ export const cvPl: CVData = {
       ],
     },
     {
-      title: "Systems engineer",
+      title: "Systems Engineer",
       company: "MT Silesia sp. z o.o.",
       companyUrl: "https://mt-silesia.com",
       logo: "/logos/mt-silesia.png",
@@ -186,10 +188,10 @@ export const cvPl: CVData = {
       employmentType: "część etatu",
       bullets: [
         "Doprowadzenie projektu zamrożonego na ponad rok do stanu bliskiego produkcyjnego",
-        "Scalenie porzuconej wersji oryginalnej i pivotu, migracja z Expo SDK 46/51 przez 52,53 do 54, naprawa breaking changes, patchowanie paczek npm, internal release: APK + TestFlight, aktualizacje OTA",
+        "Scalenie porzuconej wersji oryginalnej i pivotu, migracja z Expo SDK 46/51 przez 52, 53 do 54, naprawa breaking changes, patchowanie paczek npm, internal release: APK + TestFlight, aktualizacje OTA",
         "Współtworzenie backendu Strapi od strony FE — wymiana mocków: crypto / RE / watchlist / portfolio",
         "Przepisanie uwierzytelnienia: rejestracja, KYC, auto-login, biometria, reset Redux po wylogowaniu",
-        "Przełącznik API dev/prod ukryty za feature flag'ą",
+        "Przełącznik API dev/prod ukryty za feature flagą",
       ],
       techStack: "React Native + Expo, TypeScript, Redux Toolkit + redux-persist, Sentry, Strapi (BE)",
     },
@@ -201,10 +203,10 @@ export const cvPl: CVData = {
       period: "06.2023 – 07.2025",
       employmentType: "część etatu",
       bullets: [
-        "Refactor płaskiej struktury do `src/`, wydzielenie `shared/` z duplikatów, centralizacja design systemu",
+        "Refactor płaskiej struktury do src/, wydzielenie shared/ z duplikatów, centralizacja design systemu",
         "Profil/Ustawienia: ekran konta, usunięcie konta, switch powiadomień ze zgodą w Firestore",
         "Odkrywaj: trzy sekcje (Edukacja, Ćwiczenia, Narzędzia), listy uczuć i potrzeb z kategoryzacją",
-        "Dziennik: kontekst compass/konflikt/trening w typie `SessionSimplified`, usuwanie wpisów z potwierdzeniem",
+        "Dziennik: kontekst compass/konflikt/trening w typie SessionSimplified, usuwanie wpisów z potwierdzeniem",
       ],
       techStack: "React Native + Expo, TypeScript, expo-router, Recoil + recoil-persist, Firebase (Auth + Firestore), i18next, Sentry, SQLite",
     },
@@ -238,8 +240,7 @@ export const cvPl: CVData = {
           period: "08.2022 – 06.2023",
           bullets: [
             "Rozwój platformy gamingowej oraz landing page / launchera, praca w zespole",
-            "Aktywny wkład w koncepcje UI/UX, burze mózgów nad standardami czystego kodu",
-            "Mentoring juniorów w zakresie projektów i dobrych praktyk",
+            "Wkład w koncepcje UI/UX i standardy czystego kodu, mentoring juniorów w zakresie projektów i dobrych praktyk",
           ],
         },
         {
@@ -247,8 +248,7 @@ export const cvPl: CVData = {
           logo: "/logos/starterra.png",
           period: "01–06.2022",
           bullets: [
-            "Utrzymanie i rozwój IDO Launchpada",
-            "Odpowiedzialność za najwyższą jakość treści",
+            "Utrzymanie i rozwój IDO Launchpada, odpowiedzialność za najwyższą jakość treści",
           ],
         },
       ],
@@ -271,6 +271,7 @@ export const cvPl: CVData = {
     {
       title: "Freelance i mniejsze projekty",
       period: "2018 – 2023",
+      pdfPageBreakBefore: true,
       subRolesLayout: "columns",
       subRoles: [
         {
@@ -307,7 +308,7 @@ export const cvPl: CVData = {
         "Szczegółowy projekt rurociągów dla systemów przesyłu wody Jubail-Riyadh, Rabigh-Jeddah",
         "Zapewnienie wysokiej jakości i precyzji danych na tysiącach rysunków izometrycznych",
         "Dogłębne poznanie struktur danych Autodesk w celu tworzenia narzędzi dla projektów rurociągów",
-        "Współpraca z zespołami wewnętrznymi: architektonicznym, sanitarnym, budowlanym, drogowym, elektrycznym, mechanicznym",
+        "Współpraca z zespołami: architektonicznym, sanitarnym, budowlanym, drogowym, elektrycznym, mechanicznym",
         "Komunikacja z zewnętrznym zespołem procesowym (niemiecki ILF) oraz dostawcami (producenci zbiorników)",
       ],
       techStack: "AutoCAD, AutoCAD Plant 3D, MS Office, VBA, VB.Net, SQL",
@@ -362,10 +363,10 @@ export const cvPl: CVData = {
   },
   skills: {
     other: "Algorytmy, struktury danych, kryptografia, cierpliwość i wytrwałość w mierzeniu się z problemami i zawiłym legacy code",
-    soft: "Myślenie analityczne, kreatywność, szybka adaptacja do zmieniających się warunków, priorytetyzacja zadań, odpowiedzialność, decyzyjność, komunikacja, empatia",
+    soft: "Myślenie analityczne, szybka adaptacja, priorytetyzacja zadań, odpowiedzialność, decyzyjność, komunikacja, empatia",
     languages: "Angielski (zaawansowany C1), hiszpański (podstawowy), niemiecki (podstawowy)",
   },
   hobbies: "Narciarstwo, jazda na łyżwach i rolkach",
   gdprNotice:
-    "Wyrażam zgodę na przetwarzanie moich danych osobowych zawartych w niniejszym dokumencie do realizacji procesu rekrutacji zgodnie z ustawą z dnia 10 maja 2018 roku o ochronie danych osobowych (Dz. Ustaw z 2018, poz. 1000) oraz zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (RODO).",
+    "Wyrażam zgodę na przetwarzanie moich danych osobowych zawartych w CV na potrzeby bieżącej oraz przyszłych rekrutacji.",
 };

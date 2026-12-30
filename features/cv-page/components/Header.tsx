@@ -19,7 +19,7 @@ export function Header({ data }: { data: CVData }) {
           <span>{data.name.first}</span>{" "}
           <span className="text-accent">{data.name.last}</span>
         </h1>
-        <p className="mt-2 text-lg sm:text-xl leading-snug">
+        <p className="mt-1 text-xl sm:text-[23px] leading-snug">
           <InlineText text={data.headline} />
         </p>
         <div className="mt-2 text-sm sm:text-[15px] leading-snug text-foreground/90 space-y-0.5">

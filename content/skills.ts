@@ -21,9 +21,9 @@ export interface SkillItem {
 export type SkillGroupKey =
   | "languages"
   | "web"
+  | "backend"
   | "mobile"
   | "blockchain"
-  | "backend"
   | "cloud"
   | "ai";
 
@@ -65,6 +65,22 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
+    key: "backend",
+    items: [
+      { name: "Express.js", level: "strong" },
+      { name: "Next.js", level: "regular", ai: true },
+      { name: "Clerk", level: "regular", ai: true },
+      { name: "Redis", level: "regular", ai: true },
+      { name: "Node.js", level: "regular" },
+      { name: "Firebase", level: "regular" },
+      { name: "PostgreSQL", level: "regular" },
+      { name: "SQLite", level: "regular" },
+      { name: "NestJS", level: "regular" },
+      { name: "MySQL", level: "regular" },
+      { name: "MongoDB", level: "regular" },
+    ],
+  },
+  {
     key: "mobile",
     items: [
       { name: "React Native + Expo", level: "strong" },
@@ -84,22 +100,6 @@ export const skillGroups: SkillGroup[] = [
       { name: "viem", level: "regular" },
       { name: "Solidity", level: "faint" },
       { name: "Hardhat", level: "faint" },
-    ],
-  },
-  {
-    key: "backend",
-    items: [
-      { name: "Express.js", level: "strong" },
-      { name: "Next.js", level: "regular", ai: true },
-      { name: "Clerk", level: "regular", ai: true },
-      { name: "Redis", level: "regular", ai: true },
-      { name: "Node.js", level: "regular" },
-      { name: "Firebase", level: "regular" },
-      { name: "PostgreSQL", level: "regular" },
-      { name: "SQLite", level: "regular" },
-      { name: "NestJS", level: "regular" },
-      { name: "MySQL", level: "regular" },
-      { name: "MongoDB", level: "regular" },
     ],
   },
   {

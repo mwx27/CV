@@ -41,7 +41,7 @@ export function RoleView({
         <View style={s.subRoleColumns} wrap={false}>
           {role.subRoles?.map((sr) => (
             <View key={sr.company} style={s.subRoleColumn}>
-              <SubRoleView sub={sr} labels={labels} />
+              <SubRoleView sub={sr} labels={labels} divider={false} />
             </View>
           ))}
         </View>

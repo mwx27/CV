@@ -46,7 +46,7 @@ function BulletList({ bullets }: { bullets: string[] }) {
   return (
     <ul className="mt-1 list-disc pl-5 text-sm leading-snug space-y-0.5">
       {bullets.map((b, i) => (
-        <li key={i}><InlineText text={b} accentLinks /></li>
+        <li key={i}><InlineText text={b} /></li>
       ))}
     </ul>
   );
@@ -62,9 +62,9 @@ function ChipIcon({ className }: { className?: string }) {
   );
 }
 
-function SubRoleBlock({ sub, techStackLabel, aiToolLabel }: { sub: CVSubRole; techStackLabel: string; aiToolLabel: string }) {
+function SubRoleBlock({ sub, techStackLabel, aiToolLabel, divider }: { sub: CVSubRole; techStackLabel: string; aiToolLabel: string; divider: boolean }) {
   return (
-    <div className="mt-3 pt-3 border-t border-[#d4d4d4] flex items-start justify-between gap-3">
+    <div className={`mt-3 flex items-start justify-between gap-3 ${divider ? "border-t border-[#d4d4d4] pt-3" : ""}`}>
       <div className="flex-1">
         <div className="text-[15px] font-semibold leading-tight">
           <OptionalLink href={sub.companyUrl} className="hover:underline">{sub.company}</OptionalLink>
@@ -125,7 +125,7 @@ export function ExperienceEntry({ role, techStackLabel, aiToolLabel }: { role: C
 
       {role.subRoles && (
         <div className={role.subRolesLayout === "columns" ? "sm:grid sm:grid-cols-2 sm:gap-x-6" : undefined}>
-          {role.subRoles.map((s) => <SubRoleBlock key={s.company} sub={s} techStackLabel={techStackLabel} aiToolLabel={aiToolLabel} />)}
+          {role.subRoles.map((s) => <SubRoleBlock key={s.company} sub={s} techStackLabel={techStackLabel} aiToolLabel={aiToolLabel} divider={role.subRolesLayout !== "columns"} />)}
         </div>
       )}
 

@@ -74,12 +74,13 @@ function formatCV(cv: CVData, lang: string): string {
     lines.push(`- ${stripBold(t)}`);
   }
 
-  lines.push(`\n## ${cv.sections.aiItExperience}\n`);
+  const withNote = (title: string, note?: string) => (note ? `${title} (${note})` : title);
+  lines.push(`\n## ${withNote(cv.sections.aiItExperience, cv.sections.aiItExperienceNote)}\n`);
   for (const role of cv.aiItExperience) {
     lines.push(formatRole(role, cv.labels));
   }
 
-  lines.push(`\n## ${cv.sections.itExperience}\n`);
+  lines.push(`\n## ${withNote(cv.sections.itExperience, cv.sections.itExperienceNote)}\n`);
   for (const role of cv.itExperience) {
     lines.push(formatRole(role, cv.labels));
   }

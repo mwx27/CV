@@ -7,9 +7,9 @@ import { OptionalLink } from "./OptionalLink";
 
 export type RoleLabels = Pick<CVData["labels"], "techStack" | "aiTool">;
 
-export function SubRoleView({ sub, labels }: { sub: CVSubRole; labels: RoleLabels }) {
+export function SubRoleView({ sub, labels, divider = true }: { sub: CVSubRole; labels: RoleLabels; divider?: boolean }) {
   return (
-    <View style={s.subRole}>
+    <View style={divider ? s.subRole : s.subRolePlain}>
       <View style={s.subRoleHeader}>
         <View style={{ flex: 1 }}>
           <Text>

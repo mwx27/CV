@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Raleway, Bebas_Neue } from "next/font/google";
+import { Raleway, Bebas_Neue, Antonio } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { routing, type AppLocale } from "@/i18n/routing";
 import "../globals.css";
@@ -17,6 +17,13 @@ const bebas = Bebas_Neue({
   subsets: ["latin", "latin-ext"],
   display: "swap",
   weight: "400",
+});
+
+const antonio = Antonio({
+  variable: "--font-display-light",
+  subsets: ["latin", "latin-ext"],
+  display: "swap",
+  weight: "300",
 });
 
 export const metadata: Metadata = {
@@ -47,7 +54,7 @@ export default async function LocaleLayout({
   return (
     <html
       lang={locale}
-      className={`${raleway.variable} ${bebas.variable} h-full antialiased`}
+      className={`${raleway.variable} ${bebas.variable} ${antonio.variable} h-full antialiased`}
     >
       <body className="min-h-full">
         <NextIntlClientProvider locale={locale} messages={{}}>
