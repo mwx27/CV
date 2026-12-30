@@ -5,8 +5,7 @@ import { Bullet } from "./Bullet";
 import { ChipIcon } from "./icons";
 import { OptionalLink } from "./OptionalLink";
 
-/** The three per-entry labels threaded through the role components. */
-export type RoleLabels = Pick<CVData["labels"], "techStack" | "status" | "aiTool">;
+export type RoleLabels = Pick<CVData["labels"], "techStack" | "aiTool">;
 
 export function SubRoleView({ sub, labels }: { sub: CVSubRole; labels: RoleLabels }) {
   return (
@@ -24,12 +23,6 @@ export function SubRoleView({ sub, labels }: { sub: CVSubRole; labels: RoleLabel
             <Text style={s.subRolePeriod}>{sub.details.join(" • ")}</Text>
           )}
           {sub.bullets.map((b, i) => <Bullet key={i} text={b} />)}
-          {sub.status && (
-            <Text style={s.statusRow}>
-              <Text style={s.techStackLabel}>{labels.status} </Text>
-              {sub.status}
-            </Text>
-          )}
           {sub.techStack && (
             <Text style={s.subTechStack}>
               <Text style={s.techStackLabel}>{labels.techStack} </Text>

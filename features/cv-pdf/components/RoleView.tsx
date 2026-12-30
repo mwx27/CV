@@ -8,14 +8,14 @@ import { SubRoleView, type RoleLabels } from "./SubRoleView";
 export function RoleView({
   role,
   labels,
-  isLast,
+  isLastOnPage,
 }: {
   role: CVRole;
   labels: RoleLabels;
-  isLast?: boolean;
+  isLastOnPage?: boolean;
 }) {
   return (
-    <View style={isLast ? [s.entry, s.entryLast] : s.entry}>
+    <View style={isLastOnPage ? [s.entry, s.entryLast] : s.entry} break={role.pdfPageBreakBefore}>
       <View style={s.entryHeader}>
         <View style={s.entryHeaderMain}>
           <Text>

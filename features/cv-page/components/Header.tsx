@@ -1,34 +1,7 @@
 import Image from "next/image";
 import type { CVData } from "@/content/types";
-import { parseInline } from "@/content/inline";
+import { InlineText } from "./InlineText";
 import { ContactIconGlyph } from "./icons";
-
-function InlineLine({ text }: { text: string }) {
-  const spans = parseInline(text);
-  return (
-    <>
-      {spans.map((s, i) =>
-        s.href ? (
-          <a
-            key={i}
-            href={s.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={`underline decoration-1 underline-offset-2 hover:text-accent transition-colors${s.bold ? " font-bold" : ""}`}
-          >
-            {s.text}
-          </a>
-        ) : s.bold ? (
-          <strong key={i} className="font-bold">
-            {s.text}
-          </strong>
-        ) : (
-          <span key={i}>{s.text}</span>
-        ),
-      )}
-    </>
-  );
-}
 
 export function Header({ data }: { data: CVData }) {
   return (
@@ -47,12 +20,12 @@ export function Header({ data }: { data: CVData }) {
           <span className="text-accent">{data.name.last}</span>
         </h1>
         <p className="mt-2 text-lg sm:text-xl leading-snug">
-          <InlineLine text={data.headline} />
+          <InlineText text={data.headline} />
         </p>
         <div className="mt-2 text-sm sm:text-[15px] leading-snug text-foreground/90 space-y-0.5">
           {data.tagline.map((line, i) => (
             <p key={i}>
-              <InlineLine text={line} />
+              <InlineText text={line} />
             </p>
           ))}
         </div>

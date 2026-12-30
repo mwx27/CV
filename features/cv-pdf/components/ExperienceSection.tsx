@@ -1,8 +1,8 @@
 import { Text } from "@react-pdf/renderer";
 import type { CVRole } from "@/content/types";
-import { parseInline } from "@/content/inline";
 import { s } from "../styles";
 import { resolveLogos } from "../resolveLogos";
+import { InlineText } from "./InlineText";
 import { RoleView } from "./RoleView";
 import type { RoleLabels } from "./SubRoleView";
 
@@ -25,15 +25,7 @@ export function ExperienceSection({
       <Text style={intro ? [s.sectionTitle, s.sectionTitleFlush] : s.sectionTitle}>{title}</Text>
       {intro ? (
         <Text style={s.sectionIntro}>
-          {parseInline(intro).map((sp, i) =>
-            sp.bold ? (
-              <Text key={i} style={{ fontWeight: 700 }}>
-                {sp.text}
-              </Text>
-            ) : (
-              <Text key={i}>{sp.text}</Text>
-            ),
-          )}
+          <InlineText text={intro} />
         </Text>
       ) : null}
       {roles.map((r, i) => (
@@ -41,7 +33,7 @@ export function ExperienceSection({
           key={i}
           role={resolveLogos(r, origin)}
           labels={labels}
-          isLast={i === roles.length - 1}
+          isLastOnPage={i === roles.length - 1 || roles[i + 1].pdfPageBreakBefore}
         />
       ))}
     </>

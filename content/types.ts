@@ -19,7 +19,6 @@ export interface CVSubRole {
   bullets: string[];
   techStack?: string;
   aiTool?: string;
-  status?: string;
 }
 
 export interface CVRole {
@@ -33,8 +32,8 @@ export interface CVRole {
   bullets?: string[];
   techStack?: string;
   subRoles?: CVSubRole[];
-  /** "columns" sets sub-roles side by side (stacked on mobile); default is a vertical list. */
   subRolesLayout?: "list" | "columns";
+  pdfPageBreakBefore?: boolean;
 }
 
 export interface CVOtherItem {
@@ -73,7 +72,6 @@ export interface CVData {
   };
   labels: {
     techStack: string;
-    status: string;
     aiTool: string;
     skillsTechStack: string;
     skillsLegendLabel: string;

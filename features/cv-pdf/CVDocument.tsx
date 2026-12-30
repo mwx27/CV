@@ -1,11 +1,10 @@
 import { Document, Page, Text, View, Image, Link } from "@react-pdf/renderer";
 import type { CVData } from "@/content/types";
 import type { AppLocale } from "@/i18n/routing";
-import { parseInline } from "@/content/inline";
 import { skillGroups } from "@/content/skills";
 import { s, skillItemStyle, AI, FG, FG_FAINT } from "./styles";
 import { ensureFontsRegistered } from "./fonts";
-import { ExperienceSection, PdfContactIcon, ChatCta } from "./components";
+import { ExperienceSection, InlineText, PdfContactIcon, ChatCta } from "./components";
 
 export function CVDocument({
   data,
@@ -52,36 +51,12 @@ export function CVDocument({
               <Text style={[s.nameRow, s.nameAccent]}>{data.name.last}</Text>
             </View>
             <Text style={s.headline}>
-              {parseInline(data.headline).map((sp, j) =>
-                sp.bold ? (
-                  <Text key={j} style={{ fontWeight: 700 }}>
-                    {sp.text}
-                  </Text>
-                ) : (
-                  <Text key={j}>{sp.text}</Text>
-                ),
-              )}
+              <InlineText text={data.headline} />
             </Text>
             <View style={s.tagline}>
               {data.tagline.map((line, i) => (
                 <Text key={i}>
-                  {parseInline(line).map((sp, j) =>
-                    sp.href ? (
-                      <Link
-                        key={j}
-                        src={sp.href}
-                        style={[s.inlineLink, sp.bold ? { fontWeight: 700 } : {}]}
-                      >
-                        {sp.text}
-                      </Link>
-                    ) : sp.bold ? (
-                      <Text key={j} style={{ fontWeight: 700 }}>
-                        {sp.text}
-                      </Text>
-                    ) : (
-                      <Text key={j}>{sp.text}</Text>
-                    ),
-                  )}
+                  <InlineText text={line} />
                 </Text>
               ))}
             </View>

@@ -153,7 +153,6 @@ function formatSubRole(sub: CVSubRole, labels: CVData["labels"]): string {
   }
   if (sub.techStack) lines.push(`\n${labels.techStack} ${sub.techStack}`);
   if (sub.aiTool) lines.push(`${labels.aiTool} ${sub.aiTool}`);
-  if (sub.status) lines.push(`${labels.status} ${sub.status}`);
   return lines.join("\n");
 }
 

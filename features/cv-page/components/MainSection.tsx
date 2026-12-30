@@ -1,4 +1,4 @@
-import { parseInline } from "@/content/inline";
+import { InlineText } from "./InlineText";
 import { MainSectionTitle } from "./MainSectionTitle";
 
 export function MainSection({
@@ -15,15 +15,7 @@ export function MainSection({
       <MainSectionTitle rule={!intro}>{title}</MainSectionTitle>
       {intro && (
         <p className="mb-5 border-b-[3px] border-accent pb-1 text-xs leading-relaxed text-ai">
-          {parseInline(intro).map((s, i) =>
-            s.bold ? (
-              <strong key={i} className="font-semibold text-foreground">
-                {s.text}
-              </strong>
-            ) : (
-              <span key={i}>{s.text}</span>
-            ),
-          )}
+          <InlineText text={intro} />
         </p>
       )}
       <section>{children}</section>

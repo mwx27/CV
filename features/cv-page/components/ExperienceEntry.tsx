@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { ReactNode } from "react";
 import type { CVRole, CVSubRole } from "@/content/types";
 import { EntryCard } from "./EntryCard";
+import { InlineText } from "./InlineText";
 import { MetaText } from "./MetaText";
 
 function CompanyLogo({
@@ -45,7 +46,7 @@ function BulletList({ bullets }: { bullets: string[] }) {
   return (
     <ul className="mt-1 list-disc pl-5 text-sm leading-snug space-y-0.5">
       {bullets.map((b, i) => (
-        <li key={i}>{b}</li>
+        <li key={i}><InlineText text={b} accentLinks /></li>
       ))}
     </ul>
   );
@@ -61,7 +62,7 @@ function ChipIcon({ className }: { className?: string }) {
   );
 }
 
-function SubRoleBlock({ sub, techStackLabel, statusLabel, aiToolLabel }: { sub: CVSubRole; techStackLabel: string; statusLabel: string; aiToolLabel: string }) {
+function SubRoleBlock({ sub, techStackLabel, aiToolLabel }: { sub: CVSubRole; techStackLabel: string; aiToolLabel: string }) {
   return (
     <div className="mt-3 pt-3 border-t border-[#d4d4d4] flex items-start justify-between gap-3">
       <div className="flex-1">
@@ -73,13 +74,8 @@ function SubRoleBlock({ sub, techStackLabel, statusLabel, aiToolLabel }: { sub: 
           <MetaText className="block">{sub.details.join(" • ")}</MetaText>
         )}
         <BulletList bullets={sub.bullets} />
-        {sub.status && (
-          <p className="mt-1 text-[11px] sm:text-xs text-muted">
-            <span className="font-semibold">{statusLabel}</span> {sub.status}
-          </p>
-        )}
         {sub.techStack && (
-          <p className="mt-0.5 text-[11px] sm:text-xs text-muted">
+          <p className="mt-1 text-[11px] sm:text-xs text-muted">
             <span className="font-semibold">{techStackLabel}</span> {sub.techStack}
           </p>
         )}
@@ -101,7 +97,7 @@ function SubRoleBlock({ sub, techStackLabel, statusLabel, aiToolLabel }: { sub: 
   );
 }
 
-export function ExperienceEntry({ role, techStackLabel, statusLabel, aiToolLabel }: { role: CVRole; techStackLabel: string; statusLabel: string; aiToolLabel: string }) {
+export function ExperienceEntry({ role, techStackLabel, aiToolLabel }: { role: CVRole; techStackLabel: string; aiToolLabel: string }) {
   return (
     <EntryCard>
       <div className="flex items-start justify-between gap-3">
@@ -129,7 +125,7 @@ export function ExperienceEntry({ role, techStackLabel, statusLabel, aiToolLabel
 
       {role.subRoles && (
         <div className={role.subRolesLayout === "columns" ? "sm:grid sm:grid-cols-2 sm:gap-x-6" : undefined}>
-          {role.subRoles.map((s) => <SubRoleBlock key={s.company} sub={s} techStackLabel={techStackLabel} statusLabel={statusLabel} aiToolLabel={aiToolLabel} />)}
+          {role.subRoles.map((s) => <SubRoleBlock key={s.company} sub={s} techStackLabel={techStackLabel} aiToolLabel={aiToolLabel} />)}
         </div>
       )}
 

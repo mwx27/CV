@@ -50,7 +50,6 @@ export function CVPage({
               key={i}
               role={role}
               techStackLabel={data.labels.techStack}
-              statusLabel={data.labels.status}
               aiToolLabel={data.labels.aiTool}
             />
           ))}

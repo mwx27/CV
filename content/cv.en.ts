@@ -25,7 +25,6 @@ export const cvEn: CVData = {
   },
   labels: {
     techStack: "Tech stack:",
-    status: "Status:",
     aiTool: "AI tool:",
     skillsTechStack: "Tech stack",
     skillsLegendLabel: "Legend",
@@ -73,16 +72,15 @@ export const cvEn: CVData = {
           techStack:
             "React Native + Expo, TypeScript, NativeWind, TanStack Query + MMKV, Clerk, keyboard-controller, Sentry",
           aiTool: "Claude Code",
-          status: "Handed over to the client ready for store release (TestFlight, APK)",
         },
         {
           company: "CallNinja — AI call screening for seniors' caregivers",
           companyUrl: "https://callninja.io",
           logo: "/logos/callninja.png",
           period: "04.2026 – 06.2026",
-          details: ["in-house Xfaang product", "iOS"],
+          details: ["Xfaang product", "iOS"],
           bullets: [
-            "Took over an early prototype and brought the app to App Store release",
+            "Took over an early prototype and brought the app to [public App Store release](https://apps.apple.com/pl/app/callninja/id6767890911)",
             "Owned all product and architectural decisions, working within high-level business guidelines",
             "Introduced an MVVM-lite architecture with @Observable ViewModels and protocol-based DI",
             "Designed authentication based on: short-lived JWTs in Keychain, refresh token rotation, and an actor-isolated API client with deduplicated refresh",
@@ -90,14 +88,13 @@ export const cvEn: CVData = {
           ],
           techStack: "Swift + SwiftUI, Swift Concurrency, SwiftData, Swift Testing, Keychain, MVVM",
           aiTool: "Claude Code",
-          status: "Published on the App Store",
         },
         {
           company: "TasteRay — personalized movie/TV recommendations",
           companyUrl: "https://www.tasteray.com",
           logo: "/logos/tasteray.png",
           period: "11.2025 – present",
-          details: ["delegated from Xfaang", "public product", "Android, iOS"],
+          details: ["delegated from Xfaang", "Android, iOS"],
           bullets: [
             "Shared chat layer (Ask Ray + elicitation): custom AI SDK v6 transport, streaming, tool progress",
             "Cross-repo work: mobile (RN), backend (Next.js + CF Workers) and funnels (React Router 7)",
@@ -109,14 +106,13 @@ export const cvEn: CVData = {
           techStack:
             "React Native + Expo, TypeScript, NativeWind, TanStack, Clerk, react-native-webview, Sentry, PostHog, AI SDK",
           aiTool: "Claude Code",
-          status: "In development",
         },
         {
           company: "ReCloth — virtual wardrobe with AI assistant",
           companyUrl: "https://www.recloth.io",
           logo: "/logos/recloth.png",
           period: "10.2025",
-          details: ["in-house Xfaang product", "Android"],
+          details: ["internal Xfaang demo", "Android"],
           bullets: [
             "Clothing analysis pipeline with Gemini Vision: JSON schema, response in user's language (PL/EN)",
             "Image preprocessing: EXIF orientation fix and two-stage compression (5–8 MB → 200–500 KB)",
@@ -126,20 +122,18 @@ export const cvEn: CVData = {
           ],
           techStack: "Kotlin + Jetpack Compose, Coroutines/Flow, Hilt, Retrofit, Firebase (Firestore + Auth + Crashlytics), Gemini Vision API",
           aiTool: "Cursor",
-          status: "Completed — internal demo, never released",
         },
         {
           company: "Telecom app",
           logo: "/logos/nda.png",
           period: "09.2025, 03.2026",
-          details: ["in-house Xfaang product", "Android, iOS"],
+          details: ["internal Xfaang demo", "Android, iOS"],
           bullets: [
             "Android: recreated the existing iOS app from scratch — UX, screens and SwiftUI patterns translated into Jetpack Compose / Material 3",
             "iOS: took over the codebase and continued product development — implemented real-time AI integration over WebSocket",
           ],
           techStack: "Swift + SwiftUI, MVVM, SwiftData • Kotlin + Jetpack Compose, MVVM, Hilt, Room, Retrofit",
           aiTool: "Cursor (Android), Claude Code (iOS)",
-          status: "Completed — internal demo, never released",
         },
       ],
     },
@@ -150,6 +144,7 @@ export const cvEn: CVData = {
       logo: "/logos/mt-silesia.png",
       period: "08.2026 – 12.2026",
       employmentType: "half time",
+      pdfPageBreakBefore: true,
       bullets: [
         "Shared my experience with agentic software development with the whole company",
         "Co-authored the company standards for AI-assisted coding: rules, CLAUDE.md, tooling",
