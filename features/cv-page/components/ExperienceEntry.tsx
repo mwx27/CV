@@ -127,7 +127,11 @@ export function ExperienceEntry({ role, techStackLabel, statusLabel, aiToolLabel
         )}
       </div>
 
-      {role.subRoles?.map((s) => <SubRoleBlock key={s.company} sub={s} techStackLabel={techStackLabel} statusLabel={statusLabel} aiToolLabel={aiToolLabel} />)}
+      {role.subRoles && (
+        <div className={role.subRolesLayout === "columns" ? "sm:grid sm:grid-cols-2 sm:gap-x-6" : undefined}>
+          {role.subRoles.map((s) => <SubRoleBlock key={s.company} sub={s} techStackLabel={techStackLabel} statusLabel={statusLabel} aiToolLabel={aiToolLabel} />)}
+        </div>
+      )}
 
       {role.techStack && (
         <p className="mt-3 text-[11px] sm:text-xs text-muted">

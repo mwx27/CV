@@ -80,6 +80,8 @@ export const s = StyleSheet.create({
   bulletDot: { width: 8, marginLeft: 4, fontSize: 8.5 },
   bulletText: { flex: 1, fontSize: 8.5 },
   subRole: { marginTop: 4, paddingTop: 4, borderTopWidth: 0.5, borderTopColor: "#d4d4d4" },
+  subRoleColumns: { flexDirection: "row", columnGap: 16 },
+  subRoleColumn: { flex: 1 },
   subRoleHeader: { flexDirection: "row", justifyContent: "space-between", alignItems: "flex-start" },
   subRoleCompany: { fontSize: 9.5, fontWeight: 600 },
   subRolePeriod: { fontSize: 8.5, color: MUTED, marginTop: 1 },

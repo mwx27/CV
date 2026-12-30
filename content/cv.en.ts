@@ -274,37 +274,30 @@ export const cvEn: CVData = {
       techStack: "JavaScript + Node.JS, VB.Net, VBA, Batch Script, Google Cloud, AWS, Windows Server",
     },
     {
-      title: "Frontend/fullstack developer, other startups",
-      period: "2021, 2023",
+      title: "Freelance and smaller projects",
+      period: "2018 – 2023",
+      subRolesLayout: "columns",
       subRoles: [
         {
-          company: "Toshipad",
-          period: "07.2023",
-          bullets: ["Launchpad for tokens in standard BRC-20 (based on Bitcoin inscriptions)"],
+          company: "Freelance, own business",
+          period: "2018 – 2022",
+          bullets: [
+            "Algorithms for matching meetings at networking events",
+            "Running web projects and outsourcing work to a subcontractor",
+            "Data acquisition and visualisation, Excel and Google Sheets automation (VBA, JS, Python)",
+          ],
+          techStack: "HTML, CSS, JavaScript, jQuery, VBA, Python, SQL",
         },
         {
-          company: "Zjem Co Mam (proof of concept)",
-          period: "10–12.2021",
+          company: "Prototypes and MVPs",
+          period: "2021, 2023",
           bullets: [
-            "Content scraping of popular cooking pages",
-            "Backend: REST API for aggregating/editing/querying data",
+            "Toshipad: launchpad for BRC-20 tokens (Bitcoin inscriptions)",
+            "Zjem Co Mam (proof of concept): scraping of cooking websites, REST API for aggregating, editing and searching data",
           ],
+          techStack: "JavaScript, TypeScript, Node.JS + Express.js, PostgreSQL, React + Ant Design, SASS/SCSS",
         },
       ],
-      techStack: "JavaScript, TypeScript, Node.JS + Express.js, PostgreSQL, React + Ant Design, SASS/SCSS",
-    },
-    {
-      title: "Other IT freelance jobs",
-      company: "Maciej Wojda Challenge Accepted",
-      period: "2018 – 2022",
-      bullets: [
-        "Web development with subcontractor",
-        "Data acquisition and visualisation (VBA, Python)",
-        "Automation in Excel and Google spreadsheets",
-        "Migration between mailing systems",
-        "Algorithms for meetings on networking events",
-      ],
-      techStack: "HTML, CSS, jQuery, VBA, Python, SQL",
     },
   ],
   engineeringExperience: [

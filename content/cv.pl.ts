@@ -274,37 +274,30 @@ export const cvPl: CVData = {
       techStack: "JavaScript + Node.JS, VB.Net, VBA, Batch Script, Google Cloud, AWS, Windows Server",
     },
     {
-      title: "Frontend/fullstack developer, inne startupy",
-      period: "2021, 2023",
+      title: "Freelance i mniejsze projekty",
+      period: "2018 – 2023",
+      subRolesLayout: "columns",
       subRoles: [
         {
-          company: "Toshipad",
-          period: "07.2023",
-          bullets: ["Launchpad dla tokenów w standardzie BRC-20 (oparty na inskrypcjach Bitcoin)"],
+          company: "Freelance, własna działalność",
+          period: "2018 – 2022",
+          bullets: [
+            "Algorytmy kojarzenia spotkań na eventach networkingowych",
+            "Prowadzenie projektów webowych, zlecanie podwykonawcy",
+            "Pozyskiwanie i wizualizacja danych, automatyzacja Excela i arkuszy Google (VBA, JS, Python)",
+          ],
+          techStack: "HTML, CSS, JavaScript, jQuery, VBA, Python, SQL",
         },
         {
-          company: "Zjem Co Mam (proof of concept)",
-          period: "10–12.2021",
+          company: "Prototypy i MVP",
+          period: "2021, 2023",
           bullets: [
-            "Scraping treści popularnych stron kulinarnych",
-            "Backend: REST API do agregacji/edycji/wyszukiwania danych",
+            "Toshipad: launchpad tokenów BRC-20 (inskrypcje Bitcoin)",
+            "Zjem Co Mam (proof of concept): scraping stron kulinarnych, REST API do agregacji, edycji i wyszukiwania danych",
           ],
+          techStack: "JavaScript, TypeScript, Node.JS + Express.js, PostgreSQL, React + Ant Design, SASS/SCSS",
         },
       ],
-      techStack: "JavaScript, TypeScript, Node.JS + Express.js, PostgreSQL, React + Ant Design, SASS/SCSS",
-    },
-    {
-      title: "Inne zlecenia freelance IT",
-      company: "Maciej Wojda Challenge Accepted",
-      period: "2018 – 2022",
-      bullets: [
-        "Web development we współpracy z podwykonawcą",
-        "Pozyskiwanie i wizualizacja danych (VBA, Python)",
-        "Automatyzacja w Excelu i arkuszach Google",
-        "Migracja między systemami mailingowymi",
-        "Algorytmy do kojarzenia spotkań na eventach networkingowych",
-      ],
-      techStack: "HTML, CSS, jQuery, VBA, Python, SQL",
     },
   ],
   engineeringExperience: [

@@ -33,6 +33,8 @@ export interface CVRole {
   bullets?: string[];
   techStack?: string;
   subRoles?: CVSubRole[];
+  /** "columns" sets sub-roles side by side (stacked on mobile); default is a vertical list. */
+  subRolesLayout?: "list" | "columns";
 }
 
 export interface CVOtherItem {

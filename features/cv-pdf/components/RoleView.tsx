@@ -37,7 +37,17 @@ export function RoleView({
           </OptionalLink>
         )}
       </View>
-      {role.subRoles?.map((sr) => <SubRoleView key={sr.company} sub={sr} labels={labels} />)}
+      {role.subRolesLayout === "columns" ? (
+        <View style={s.subRoleColumns} wrap={false}>
+          {role.subRoles?.map((sr) => (
+            <View key={sr.company} style={s.subRoleColumn}>
+              <SubRoleView sub={sr} labels={labels} />
+            </View>
+          ))}
+        </View>
+      ) : (
+        role.subRoles?.map((sr) => <SubRoleView key={sr.company} sub={sr} labels={labels} />)
+      )}
       {role.techStack && (
         <Text style={s.techStack}>
           <Text style={s.techStackLabel}>{labels.techStack} </Text>
